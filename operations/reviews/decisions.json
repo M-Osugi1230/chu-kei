@@ -256183,5 +256183,31 @@
     "decisionReason": "正式な中期経営計画は2026-03-13策定の2027年1月期～2029年1月期の計画であり、最終年度目標は売上高317億円・営業利益86.5億円・経常利益88.3億円・当期純利益61.2億円。バンドルの270億円・60億円・63億円は決算短信の2027年1月期会社予想である。",
     "createdAt": "2026-11-26T12:52:00.000Z",
     "reviewedAt": "2026-11-26T12:58:00.000Z"
+  },
+  {
+    "id": "review-4369-20261130-dividend",
+    "companyCode": "4369",
+    "fromStage": "core",
+    "targetStage": "core",
+    "status": "changes_requested",
+    "checklist": {
+      "officialSource": true,
+      "publicationDate": true,
+      "pageEvidence": true,
+      "numbersUnitsYears": true,
+      "strategyClassification": true,
+      "comparisonDisplay": true,
+      "mobileDisplay": true
+    },
+    "author": "claude-primary-review",
+    "reviewer": "claude-primary-review",
+    "sourceUrl": "https://www.trichemical.com/ir/pdf/2026031302.pdf",
+    "sourcePages": [
+      "中期経営計画策定に関するお知らせ p.2"
+    ],
+    "note": "開示PDFの目標表を画像で直接確認したところ、年間配当金は2027年1月期35円、2028年1月期は未定、2029年1月期は未定。一次レビュー（m2b3）の「2028年1月期も35円」は読み取り誤り。",
+    "decisionReason": "数値目標表の年間配当金行が 2027年1月期 35円 / 2028年1月期 未定 / 2029年1月期 未定 であることを、PDF p.2 の画像で目視確認した。",
+    "createdAt": "2026-11-30T00:40:00.000Z",
+    "reviewedAt": "2026-11-30T00:45:00.000Z"
   }
 ]

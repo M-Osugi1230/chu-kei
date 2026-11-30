@@ -156571,5 +156571,19 @@
     "reviewDecisionId": "review-4369-20261126-forecast-mixing",
     "detectedAt": "2026-11-26T12:45:00.000Z",
     "correctedAt": "2026-11-26T12:58:00.000Z"
+  },
+  {
+    "id": "correction-4369-20261130-dividend",
+    "companyCode": "4369",
+    "fieldPath": "returnPolicy,evidenceRefs",
+    "before": "年間配当金は2027年1月期・2028年1月期とも1株35円を計画する（2029年1月期は未定）",
+    "after": "年間配当金は2027年1月期に1株35円を計画する（2028年1月期・2029年1月期は未定）",
+    "reason": "2026-11-26の訂正で一次レビュー（m2b3）の株主還元方針を採用したが、開示PDFの経営数値目標表を画像で再確認したところ、2028年1月期の年間配当金は「未定」だった。一次レビューの読み取り誤りを正す（目標表の他の値は一次レビューと一致を確認済み）。",
+    "sourceUrl": "https://www.trichemical.com/ir/pdf/2026031302.pdf",
+    "sourcePage": "中期経営計画策定に関するお知らせ p.2（経営数値目標：年間配当金）",
+    "status": "corrected",
+    "reviewDecisionId": "review-4369-20261130-dividend",
+    "detectedAt": "2026-11-30T00:34:00.000Z",
+    "correctedAt": "2026-11-30T00:45:00.000Z"
   }
 ]

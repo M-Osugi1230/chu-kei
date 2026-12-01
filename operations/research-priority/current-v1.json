@@ -1,8 +1,8 @@
 {
   "version": "chu-kei-research-priority-v1",
-  "generatedAt": "2026-11-27T04:35:31.448Z",
-  "universeGeneratedAt": "2026-11-27T04:35:04.580Z",
-  "sourceBundleSha256": "c69c91c7b8fae97edcdce9dbc21bbbddb1bfa0096e7f8aba2969d8f563b66ce6",
+  "generatedAt": "2026-12-01T09:59:25.661Z",
+  "universeGeneratedAt": "2026-12-01T09:59:24.829Z",
+  "sourceBundleSha256": "c98d9453051306a5df976811d82c72eb1aca51acc87f5d909848e7798dd760ff",
   "policy": {
     "productGoal": "企業数の網羅性を維持しながら、企業発見・比較能力を最大化する",
     "priorityOrder": [
@@ -21,9 +21,9 @@
     "planResolved": 1401,
     "planPending": 2285,
     "planCandidateHinted": 1570,
-    "currentOrUnstructuredPlan": 1389,
-    "comparisonCoreQueued": 1313,
-    "noCurrentCoreRequired": 12
+    "currentOrUnstructuredPlan": 1386,
+    "comparisonCoreQueued": 1310,
+    "noCurrentCoreRequired": 15
   },
   "comparisonCoreDefinition": [
     {
@@ -54251,35 +54251,6 @@
       },
       {
         "layer": "L2_COMPARISON_CORE",
-        "code": "2975",
-        "name": "スター・マイカ・ホールディングス",
-        "market": "Prime",
-        "industry": "不動産業",
-        "planStatus": "current",
-        "priorityBand": "P1",
-        "priorityScore": 503,
-        "comparisonReadiness": 0.9167,
-        "availableFields": [
-          "period",
-          "revenue",
-          "profit",
-          "margin",
-          "capital",
-          "returnPolicy",
-          "strategy",
-          "evidence"
-        ],
-        "missingFields": [
-          {
-            "key": "progress",
-            "label": "最新進捗",
-            "impactWeight": 3
-          }
-        ],
-        "researchTask": "比較を成立させるCore欠損だけを一次情報から補完する"
-      },
-      {
-        "layer": "L2_COMPARISON_CORE",
         "code": "2982",
         "name": "ＡＤワークスグループ",
         "market": "Prime",
@@ -81859,35 +81830,6 @@
       },
       {
         "layer": "L2_COMPARISON_CORE",
-        "code": "8923",
-        "name": "トーセイ",
-        "market": "Prime",
-        "industry": "不動産業",
-        "planStatus": "current",
-        "priorityBand": "P1",
-        "priorityScore": 503,
-        "comparisonReadiness": 0.9167,
-        "availableFields": [
-          "period",
-          "revenue",
-          "profit",
-          "margin",
-          "capital",
-          "returnPolicy",
-          "strategy",
-          "evidence"
-        ],
-        "missingFields": [
-          {
-            "key": "progress",
-            "label": "最新進捗",
-            "impactWeight": 3
-          }
-        ],
-        "researchTask": "比較を成立させるCore欠損だけを一次情報から補完する"
-      },
-      {
-        "layer": "L2_COMPARISON_CORE",
         "code": "8927",
         "name": "明豊エンタープライズ",
         "market": "Standard",
@@ -83544,35 +83486,6 @@
         "code": "9310",
         "name": "日本トランスシティ",
         "market": "Prime",
-        "industry": "倉庫・運輸関連業",
-        "planStatus": "current",
-        "priorityBand": "P1",
-        "priorityScore": 503,
-        "comparisonReadiness": 0.9167,
-        "availableFields": [
-          "period",
-          "revenue",
-          "profit",
-          "margin",
-          "capital",
-          "returnPolicy",
-          "strategy",
-          "evidence"
-        ],
-        "missingFields": [
-          {
-            "key": "progress",
-            "label": "最新進捗",
-            "impactWeight": 3
-          }
-        ],
-        "researchTask": "比較を成立させるCore欠損だけを一次情報から補完する"
-      },
-      {
-        "layer": "L2_COMPARISON_CORE",
-        "code": "9313",
-        "name": "丸八倉庫",
-        "market": "Standard",
         "industry": "倉庫・運輸関連業",
         "planStatus": "current",
         "priorityBand": "P1",
@@ -85493,6 +85406,12 @@
       "checkedAt": "2026-11-21"
     },
     {
+      "code": "2975",
+      "name": "スター・マイカ・ホールディングス",
+      "status": "expired",
+      "checkedAt": "2026-08-08"
+    },
+    {
       "code": "3038",
       "name": "神戸物産",
       "status": "expired",
@@ -85527,6 +85446,18 @@
       "name": "ＳＢＩホールディングス",
       "status": "expired",
       "checkedAt": "2026-07-13"
+    },
+    {
+      "code": "8923",
+      "name": "トーセイ",
+      "status": "expired",
+      "checkedAt": "2026-11-21"
+    },
+    {
+      "code": "9313",
+      "name": "丸八倉庫",
+      "status": "expired",
+      "checkedAt": "2026-11-21"
     }
   ]
 }

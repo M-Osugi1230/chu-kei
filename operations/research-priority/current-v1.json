@@ -1,7 +1,7 @@
 {
   "version": "chu-kei-research-priority-v1",
-  "generatedAt": "2026-12-02T08:15:04.070Z",
-  "universeGeneratedAt": "2026-12-02T08:14:55.697Z",
+  "generatedAt": "2026-12-02T08:26:20.607Z",
+  "universeGeneratedAt": "2026-12-02T08:26:19.396Z",
   "sourceBundleSha256": "c98d9453051306a5df976811d82c72eb1aca51acc87f5d909848e7798dd760ff",
   "policy": {
     "productGoal": "企業数の網羅性を維持しながら、企業発見・比較能力を最大化する",
@@ -18,11 +18,11 @@
   "counts": {
     "universe": 3686,
     "sourceBundleCompanies": 3000,
-    "planResolved": 1401,
-    "planPending": 2285,
-    "planCandidateHinted": 1570,
-    "currentOrUnstructuredPlan": 1386,
-    "comparisonCoreQueued": 1310,
+    "planResolved": 1402,
+    "planPending": 2284,
+    "planCandidateHinted": 1569,
+    "currentOrUnstructuredPlan": 1387,
+    "comparisonCoreQueued": 1311,
     "noCurrentCoreRequired": 15
   },
   "comparisonCoreDefinition": [
@@ -28441,28 +28441,6 @@
         "layer": "L1_PLAN_DETECTION",
         "code": "4360",
         "name": "マナック・ケミカル・パートナーズ",
-        "market": "Standard",
-        "industry": "化学",
-        "priorityBand": "P0",
-        "priorityScore": 1060,
-        "candidateHintScore": 60,
-        "candidateHints": [
-          "source_url_present",
-          "plan_published_date_present",
-          "evidence_refs_present",
-          "existing_structured_record"
-        ],
-        "researchTask": "一次情報で現行中計・過去中計・正式中計なし・未構造化のいずれかを確認する",
-        "completionRequires": [
-          "checkedAt",
-          "sourceUrl",
-          "explicit_status"
-        ]
-      },
-      {
-        "layer": "L1_PLAN_DETECTION",
-        "code": "4361",
-        "name": "川口化学工業",
         "market": "Standard",
         "industry": "化学",
         "priorityBand": "P0",
@@ -61128,6 +61106,35 @@
         "name": "メディカルシステムネットワーク",
         "market": "Standard",
         "industry": "小売業",
+        "planStatus": "current",
+        "priorityBand": "P1",
+        "priorityScore": 503,
+        "comparisonReadiness": 0.9167,
+        "availableFields": [
+          "period",
+          "revenue",
+          "profit",
+          "margin",
+          "capital",
+          "returnPolicy",
+          "strategy",
+          "evidence"
+        ],
+        "missingFields": [
+          {
+            "key": "progress",
+            "label": "最新進捗",
+            "impactWeight": 3
+          }
+        ],
+        "researchTask": "比較を成立させるCore欠損だけを一次情報から補完する"
+      },
+      {
+        "layer": "L2_COMPARISON_CORE",
+        "code": "4361",
+        "name": "川口化学工業",
+        "market": "Standard",
+        "industry": "化学",
         "planStatus": "current",
         "priorityBand": "P1",
         "priorityScore": 503,

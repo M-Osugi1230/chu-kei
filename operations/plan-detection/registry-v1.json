@@ -1,18 +1,18 @@
 {
   "version": "plan-detection-registry-v1",
-  "universeGeneratedAt": "2026-12-02T08:14:55.697Z",
+  "universeGeneratedAt": "2026-12-02T08:26:19.396Z",
   "sourceFetchedAt": "2026-12-01T09:59:24.662287Z",
   "companyCount": 3686,
-  "resolvedCount": 1401,
-  "detectionCoverage": 0.380087,
+  "resolvedCount": 1402,
+  "detectionCoverage": 0.380358,
   "verifiedOverrideCount": 61,
-  "primaryReviewedOverrideCount": 1276,
+  "primaryReviewedOverrideCount": 1277,
   "counts": {
-    "current": 1386,
+    "current": 1387,
     "expired": 15,
     "no_formal_plan": 0,
     "found_unstructured": 0,
-    "not_checked": 2285
+    "not_checked": 2284
   },
   "companies": [
     {
@@ -26360,16 +26360,28 @@
       "name": "川口化学工業",
       "market": "Standard",
       "industry": "化学",
-      "status": "not_checked",
+      "status": "current",
       "review": {
-        "checkedAt": null,
-        "sourceUrl": null,
-        "sourceTitle": null,
-        "sourceType": null,
-        "method": null,
-        "note": null
+        "checkedAt": "2026-12-02",
+        "sourceUrl": "https://www.release.tdnet.info/inbs/140120261127587803.pdf",
+        "sourceTitle": "中期経営計画（126期－130期）",
+        "sourceType": "first_party_primary_reviewed",
+        "method": "quality_rebase_primary_review_l1_seed_v1",
+        "note": "primary human review confirmed formal plan; plan end 2031-11-30 derived from 2031年11月期"
       },
-      "derivation": null
+      "derivation": {
+        "referenceDate": "2026-12-02",
+        "assuranceTier": "primary_human_review",
+        "formalPlanConfirmed": true,
+        "classification": "formal_midterm_management_plan",
+        "period": "2027年11月期～2031年11月期",
+        "planEndDate": "2031-11-30",
+        "planEndBasis": "2031年11月期",
+        "planEndPrecision": "month_end",
+        "primaryReviewFile": "operations/quality-rebase/phase2/primary-reviews/4361-primary-review-v1.json",
+        "publishedDate": "2026-12-01",
+        "supersededByIndependentSeed": false
+      }
     },
     {
       "code": "4362",

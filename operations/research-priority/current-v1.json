@@ -1,7 +1,7 @@
 {
   "version": "chu-kei-research-priority-v1",
-  "generatedAt": "2026-12-08T07:10:06.043Z",
-  "universeGeneratedAt": "2026-12-08T07:10:04.828Z",
+  "generatedAt": "2026-12-08T22:59:40.465Z",
+  "universeGeneratedAt": "2026-12-08T22:59:38.637Z",
   "sourceBundleSha256": "bf0c7f54d6d7a29b487c0be8c06ee36957abf2bc5c2c5da030710f36b49ca3f7",
   "policy": {
     "productGoal": "企業数の網羅性を維持しながら、企業発見・比較能力を最大化する",
@@ -18,11 +18,11 @@
   "counts": {
     "universe": 3689,
     "sourceBundleCompanies": 3000,
-    "planResolved": 1401,
-    "planPending": 2288,
-    "planCandidateHinted": 1569,
-    "currentOrUnstructuredPlan": 1386,
-    "comparisonCoreQueued": 1310,
+    "planResolved": 1402,
+    "planPending": 2287,
+    "planCandidateHinted": 1568,
+    "currentOrUnstructuredPlan": 1387,
+    "comparisonCoreQueued": 1311,
     "noCurrentCoreRequired": 15
   },
   "comparisonCoreDefinition": [
@@ -22591,28 +22591,6 @@
         "name": "ステップ",
         "market": "Prime",
         "industry": "サービス業",
-        "priorityBand": "P0",
-        "priorityScore": 1060,
-        "candidateHintScore": 60,
-        "candidateHints": [
-          "source_url_present",
-          "plan_published_date_present",
-          "evidence_refs_present",
-          "existing_structured_record"
-        ],
-        "researchTask": "一次情報で現行中計・過去中計・正式中計なし・未構造化のいずれかを確認する",
-        "completionRequires": [
-          "checkedAt",
-          "sourceUrl",
-          "explicit_status"
-        ]
-      },
-      {
-        "layer": "L1_PLAN_DETECTION",
-        "code": "9824",
-        "name": "泉州電業",
-        "market": "Prime",
-        "industry": "卸売業",
         "priorityBand": "P0",
         "priorityScore": 1060,
         "candidateHintScore": 60,
@@ -85273,6 +85251,35 @@
         "name": "ナック",
         "market": "Prime",
         "industry": "サービス業",
+        "planStatus": "current",
+        "priorityBand": "P1",
+        "priorityScore": 503,
+        "comparisonReadiness": 0.9167,
+        "availableFields": [
+          "period",
+          "revenue",
+          "profit",
+          "margin",
+          "capital",
+          "returnPolicy",
+          "strategy",
+          "evidence"
+        ],
+        "missingFields": [
+          {
+            "key": "progress",
+            "label": "最新進捗",
+            "impactWeight": 3
+          }
+        ],
+        "researchTask": "比較を成立させるCore欠損だけを一次情報から補完する"
+      },
+      {
+        "layer": "L2_COMPARISON_CORE",
+        "code": "9824",
+        "name": "泉州電業",
+        "market": "Prime",
+        "industry": "卸売業",
         "planStatus": "current",
         "priorityBand": "P1",
         "priorityScore": 503,

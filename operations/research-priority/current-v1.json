@@ -1,7 +1,7 @@
 {
   "version": "chu-kei-research-priority-v1",
-  "generatedAt": "2026-12-05T22:22:08.312Z",
-  "universeGeneratedAt": "2026-12-02T22:24:38.695Z",
+  "generatedAt": "2026-12-07T23:58:25.279Z",
+  "universeGeneratedAt": "2026-12-07T23:58:23.401Z",
   "sourceBundleSha256": "c98d9453051306a5df976811d82c72eb1aca51acc87f5d909848e7798dd760ff",
   "policy": {
     "productGoal": "企業数の網羅性を維持しながら、企業発見・比較能力を最大化する",
@@ -16,13 +16,13 @@
     "deepResearchRule": "L3はユーザー需要または明示された調査目的がある場合のみ起票する"
   },
   "counts": {
-    "universe": 3686,
+    "universe": 3689,
     "sourceBundleCompanies": 3000,
-    "planResolved": 1402,
-    "planPending": 2284,
+    "planResolved": 1401,
+    "planPending": 2288,
     "planCandidateHinted": 1569,
-    "currentOrUnstructuredPlan": 1387,
-    "comparisonCoreQueued": 1311,
+    "currentOrUnstructuredPlan": 1386,
+    "comparisonCoreQueued": 1310,
     "noCurrentCoreRequired": 15
   },
   "comparisonCoreDefinition": [
@@ -2997,29 +2997,6 @@
       },
       {
         "layer": "L1_PLAN_DETECTION",
-        "code": "3987",
-        "name": "エコモット",
-        "market": "Growth",
-        "industry": "情報・通信業",
-        "priorityBand": "P0",
-        "priorityScore": 1100,
-        "candidateHintScore": 100,
-        "candidateHints": [
-          "plan_like_document_title",
-          "source_url_present",
-          "plan_published_date_present",
-          "evidence_refs_present",
-          "existing_structured_record"
-        ],
-        "researchTask": "一次情報で現行中計・過去中計・正式中計なし・未構造化のいずれかを確認する",
-        "completionRequires": [
-          "checkedAt",
-          "sourceUrl",
-          "explicit_status"
-        ]
-      },
-      {
-        "layer": "L1_PLAN_DETECTION",
         "code": "3989",
         "name": "シェアリングテクノロジー",
         "market": "Growth",
@@ -3530,29 +3507,6 @@
         "name": "クラシコ",
         "market": "Growth",
         "industry": "繊維製品",
-        "priorityBand": "P0",
-        "priorityScore": 1100,
-        "candidateHintScore": 100,
-        "candidateHints": [
-          "plan_like_document_title",
-          "source_url_present",
-          "plan_published_date_present",
-          "evidence_refs_present",
-          "existing_structured_record"
-        ],
-        "researchTask": "一次情報で現行中計・過去中計・正式中計なし・未構造化のいずれかを確認する",
-        "completionRequires": [
-          "checkedAt",
-          "sourceUrl",
-          "explicit_status"
-        ]
-      },
-      {
-        "layer": "L1_PLAN_DETECTION",
-        "code": "446A",
-        "name": "ノースサンド",
-        "market": "Growth",
-        "industry": "サービス業",
         "priorityBand": "P0",
         "priorityScore": 1100,
         "candidateHintScore": 100,
@@ -7624,6 +7578,29 @@
         "name": "石原ケミカル",
         "market": "Prime",
         "industry": "化学",
+        "priorityBand": "P0",
+        "priorityScore": 1100,
+        "candidateHintScore": 100,
+        "candidateHints": [
+          "plan_like_document_title",
+          "source_url_present",
+          "plan_published_date_present",
+          "evidence_refs_present",
+          "existing_structured_record"
+        ],
+        "researchTask": "一次情報で現行中計・過去中計・正式中計なし・未構造化のいずれかを確認する",
+        "completionRequires": [
+          "checkedAt",
+          "sourceUrl",
+          "explicit_status"
+        ]
+      },
+      {
+        "layer": "L1_PLAN_DETECTION",
+        "code": "446A",
+        "name": "ノースサンド",
+        "market": "Prime",
+        "industry": "サービス業",
         "priorityBand": "P0",
         "priorityScore": 1100,
         "candidateHintScore": 100,
@@ -11764,6 +11741,29 @@
         "name": "昭和パックス",
         "market": "Standard",
         "industry": "パルプ・紙",
+        "priorityBand": "P0",
+        "priorityScore": 1100,
+        "candidateHintScore": 100,
+        "candidateHints": [
+          "plan_like_document_title",
+          "source_url_present",
+          "plan_published_date_present",
+          "evidence_refs_present",
+          "existing_structured_record"
+        ],
+        "researchTask": "一次情報で現行中計・過去中計・正式中計なし・未構造化のいずれかを確認する",
+        "completionRequires": [
+          "checkedAt",
+          "sourceUrl",
+          "explicit_status"
+        ]
+      },
+      {
+        "layer": "L1_PLAN_DETECTION",
+        "code": "3987",
+        "name": "エコモット",
+        "market": "Standard",
+        "industry": "情報・通信業",
         "priorityBand": "P0",
         "priorityScore": 1100,
         "candidateHintScore": 100,
@@ -35324,23 +35324,6 @@
       },
       {
         "layer": "L1_PLAN_DETECTION",
-        "code": "4178",
-        "name": "Ｓｈａｒｉｎｇ Ｉｎｎｏｖａｔｉｏｎｓ",
-        "market": "Growth",
-        "industry": "情報・通信業",
-        "priorityBand": "P0",
-        "priorityScore": 1000,
-        "candidateHintScore": 0,
-        "candidateHints": [],
-        "researchTask": "一次情報で現行中計・過去中計・正式中計なし・未構造化のいずれかを確認する",
-        "completionRequires": [
-          "checkedAt",
-          "sourceUrl",
-          "explicit_status"
-        ]
-      },
-      {
-        "layer": "L1_PLAN_DETECTION",
         "code": "4179",
         "name": "ジーネクスト",
         "market": "Growth",
@@ -37691,6 +37674,108 @@
         "name": "トグルホールディングス",
         "market": "Growth",
         "industry": "不動産業",
+        "priorityBand": "P0",
+        "priorityScore": 1000,
+        "candidateHintScore": 0,
+        "candidateHints": [],
+        "researchTask": "一次情報で現行中計・過去中計・正式中計なし・未構造化のいずれかを確認する",
+        "completionRequires": [
+          "checkedAt",
+          "sourceUrl",
+          "explicit_status"
+        ]
+      },
+      {
+        "layer": "L1_PLAN_DETECTION",
+        "code": "653A",
+        "name": "ＭａｂＧｅｎｅｓｉｓ",
+        "market": "Growth",
+        "industry": "医薬品",
+        "priorityBand": "P0",
+        "priorityScore": 1000,
+        "candidateHintScore": 0,
+        "candidateHints": [],
+        "researchTask": "一次情報で現行中計・過去中計・正式中計なし・未構造化のいずれかを確認する",
+        "completionRequires": [
+          "checkedAt",
+          "sourceUrl",
+          "explicit_status"
+        ]
+      },
+      {
+        "layer": "L1_PLAN_DETECTION",
+        "code": "656A",
+        "name": "Ａｌｌｇａｎｉｚｅ Ｈｏｌｄｉｎｇｓ",
+        "market": "Growth",
+        "industry": "情報・通信業",
+        "priorityBand": "P0",
+        "priorityScore": 1000,
+        "candidateHintScore": 0,
+        "candidateHints": [],
+        "researchTask": "一次情報で現行中計・過去中計・正式中計なし・未構造化のいずれかを確認する",
+        "completionRequires": [
+          "checkedAt",
+          "sourceUrl",
+          "explicit_status"
+        ]
+      },
+      {
+        "layer": "L1_PLAN_DETECTION",
+        "code": "657A",
+        "name": "ＨｉＪｏＪｏ Ｐａｒｔｎｅｒｓ",
+        "market": "Growth",
+        "industry": "証券、商品先物取引業",
+        "priorityBand": "P0",
+        "priorityScore": 1000,
+        "candidateHintScore": 0,
+        "candidateHints": [],
+        "researchTask": "一次情報で現行中計・過去中計・正式中計なし・未構造化のいずれかを確認する",
+        "completionRequires": [
+          "checkedAt",
+          "sourceUrl",
+          "explicit_status"
+        ]
+      },
+      {
+        "layer": "L1_PLAN_DETECTION",
+        "code": "658A",
+        "name": "ｅｓｔｉｅ",
+        "market": "Growth",
+        "industry": "情報・通信業",
+        "priorityBand": "P0",
+        "priorityScore": 1000,
+        "candidateHintScore": 0,
+        "candidateHints": [],
+        "researchTask": "一次情報で現行中計・過去中計・正式中計なし・未構造化のいずれかを確認する",
+        "completionRequires": [
+          "checkedAt",
+          "sourceUrl",
+          "explicit_status"
+        ]
+      },
+      {
+        "layer": "L1_PLAN_DETECTION",
+        "code": "660A",
+        "name": "ＲＥＣＥＰＴＩＯＮＩＳＴ",
+        "market": "Growth",
+        "industry": "情報・通信業",
+        "priorityBand": "P0",
+        "priorityScore": 1000,
+        "candidateHintScore": 0,
+        "candidateHints": [],
+        "researchTask": "一次情報で現行中計・過去中計・正式中計なし・未構造化のいずれかを確認する",
+        "completionRequires": [
+          "checkedAt",
+          "sourceUrl",
+          "explicit_status"
+        ]
+      },
+      {
+        "layer": "L1_PLAN_DETECTION",
+        "code": "664A",
+        "name": "ＴＯＫＩＵＭ",
+        "market": "Growth",
+        "industry": "情報・通信業",
         "priorityBand": "P0",
         "priorityScore": 1000,
         "candidateHintScore": 0,
@@ -42413,23 +42498,6 @@
       },
       {
         "layer": "L1_PLAN_DETECTION",
-        "code": "6044",
-        "name": "三機サービス",
-        "market": "Standard",
-        "industry": "サービス業",
-        "priorityBand": "P0",
-        "priorityScore": 1000,
-        "candidateHintScore": 0,
-        "candidateHints": [],
-        "researchTask": "一次情報で現行中計・過去中計・正式中計なし・未構造化のいずれかを確認する",
-        "completionRequires": [
-          "checkedAt",
-          "sourceUrl",
-          "explicit_status"
-        ]
-      },
-      {
-        "layer": "L1_PLAN_DETECTION",
         "code": "6046",
         "name": "リンクバル",
         "market": "Standard",
@@ -43078,6 +43146,23 @@
         "layer": "L1_PLAN_DETECTION",
         "code": "6578",
         "name": "コレックホールディングス",
+        "market": "Standard",
+        "industry": "サービス業",
+        "priorityBand": "P0",
+        "priorityScore": 1000,
+        "candidateHintScore": 0,
+        "candidateHints": [],
+        "researchTask": "一次情報で現行中計・過去中計・正式中計なし・未構造化のいずれかを確認する",
+        "completionRequires": [
+          "checkedAt",
+          "sourceUrl",
+          "explicit_status"
+        ]
+      },
+      {
+        "layer": "L1_PLAN_DETECTION",
+        "code": "667A",
+        "name": "ジャパンホームシールド",
         "market": "Standard",
         "industry": "サービス業",
         "priorityBand": "P0",
@@ -43962,23 +44047,6 @@
         "layer": "L1_PLAN_DETECTION",
         "code": "7515",
         "name": "マルヨシセンター",
-        "market": "Standard",
-        "industry": "小売業",
-        "priorityBand": "P0",
-        "priorityScore": 1000,
-        "candidateHintScore": 0,
-        "candidateHints": [],
-        "researchTask": "一次情報で現行中計・過去中計・正式中計なし・未構造化のいずれかを確認する",
-        "completionRequires": [
-          "checkedAt",
-          "sourceUrl",
-          "explicit_status"
-        ]
-      },
-      {
-        "layer": "L1_PLAN_DETECTION",
-        "code": "7523",
-        "name": "アールビバン",
         "market": "Standard",
         "industry": "小売業",
         "priorityBand": "P0",
@@ -57303,35 +57371,6 @@
       },
       {
         "layer": "L2_COMPARISON_CORE",
-        "code": "3544",
-        "name": "サツドラホールディングス",
-        "market": "Standard",
-        "industry": "小売業",
-        "planStatus": "current",
-        "priorityBand": "P1",
-        "priorityScore": 503,
-        "comparisonReadiness": 0.9167,
-        "availableFields": [
-          "period",
-          "revenue",
-          "profit",
-          "margin",
-          "capital",
-          "returnPolicy",
-          "strategy",
-          "evidence"
-        ],
-        "missingFields": [
-          {
-            "key": "progress",
-            "label": "最新進捗",
-            "impactWeight": 3
-          }
-        ],
-        "researchTask": "比較を成立させるCore欠損だけを一次情報から補完する"
-      },
-      {
-        "layer": "L2_COMPARISON_CORE",
         "code": "3548",
         "name": "バロックジャパンリミテッド",
         "market": "Prime",
@@ -62293,7 +62332,7 @@
         "layer": "L2_COMPARISON_CORE",
         "code": "4574",
         "name": "大幸薬品",
-        "market": "Prime",
+        "market": "Standard",
         "industry": "医薬品",
         "planStatus": "current",
         "priorityBand": "P1",
@@ -72820,7 +72859,7 @@
         "layer": "L2_COMPARISON_CORE",
         "code": "7038",
         "name": "フロンティア・マネジメント",
-        "market": "Prime",
+        "market": "Standard",
         "industry": "サービス業",
         "planStatus": "current",
         "priorityBand": "P1",
@@ -75343,7 +75382,7 @@
         "layer": "L2_COMPARISON_CORE",
         "code": "7600",
         "name": "日本エム・ディ・エム",
-        "market": "Prime",
+        "market": "Standard",
         "industry": "精密機器",
         "planStatus": "current",
         "priorityBand": "P1",

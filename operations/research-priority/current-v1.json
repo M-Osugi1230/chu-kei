@@ -1,7 +1,7 @@
 {
   "version": "chu-kei-research-priority-v1",
-  "generatedAt": "2026-12-08T22:59:40.465Z",
-  "universeGeneratedAt": "2026-12-08T22:59:38.637Z",
+  "generatedAt": "2026-12-10T22:18:24.521Z",
+  "universeGeneratedAt": "2026-12-10T22:18:20.688Z",
   "sourceBundleSha256": "bf0c7f54d6d7a29b487c0be8c06ee36957abf2bc5c2c5da030710f36b49ca3f7",
   "policy": {
     "productGoal": "企業数の網羅性を維持しながら、企業発見・比較能力を最大化する",
@@ -21,9 +21,9 @@
     "planResolved": 1402,
     "planPending": 2287,
     "planCandidateHinted": 1568,
-    "currentOrUnstructuredPlan": 1387,
-    "comparisonCoreQueued": 1311,
-    "noCurrentCoreRequired": 15
+    "currentOrUnstructuredPlan": 1388,
+    "comparisonCoreQueued": 1312,
+    "noCurrentCoreRequired": 14
   },
   "comparisonCoreDefinition": [
     {
@@ -76315,6 +76315,35 @@
       },
       {
         "layer": "L2_COMPARISON_CORE",
+        "code": "7804",
+        "name": "ビーアンドピー",
+        "market": "Standard",
+        "industry": "その他製品",
+        "planStatus": "current",
+        "priorityBand": "P1",
+        "priorityScore": 503,
+        "comparisonReadiness": 0.9167,
+        "availableFields": [
+          "period",
+          "revenue",
+          "profit",
+          "margin",
+          "capital",
+          "returnPolicy",
+          "strategy",
+          "evidence"
+        ],
+        "missingFields": [
+          {
+            "key": "progress",
+            "label": "最新進捗",
+            "impactWeight": 3
+          }
+        ],
+        "researchTask": "比較を成立させるCore欠損だけを一次情報から補完する"
+      },
+      {
+        "layer": "L2_COMPARISON_CORE",
         "code": "7807",
         "name": "幸和製作所",
         "market": "Standard",
@@ -85479,12 +85508,6 @@
     {
       "code": "5218",
       "name": "オハラ",
-      "status": "expired",
-      "checkedAt": "2026-11-21"
-    },
-    {
-      "code": "7804",
-      "name": "ビーアンドピー",
       "status": "expired",
       "checkedAt": "2026-11-21"
     },

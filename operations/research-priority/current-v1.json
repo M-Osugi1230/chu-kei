@@ -1,6 +1,6 @@
 {
   "version": "chu-kei-research-priority-v1",
-  "generatedAt": "2026-12-11T22:20:31.602Z",
+  "generatedAt": "2026-12-14T22:22:11.618Z",
   "universeGeneratedAt": "2026-12-11T22:19:28.988Z",
   "sourceBundleSha256": "bf0c7f54d6d7a29b487c0be8c06ee36957abf2bc5c2c5da030710f36b49ca3f7",
   "policy": {
@@ -18,12 +18,12 @@
   "counts": {
     "universe": 3689,
     "sourceBundleCompanies": 3000,
-    "planResolved": 1402,
-    "planPending": 2287,
+    "planResolved": 1403,
+    "planPending": 2286,
     "planCandidateHinted": 1568,
-    "currentOrUnstructuredPlan": 1388,
-    "comparisonCoreQueued": 1312,
-    "noCurrentCoreRequired": 14
+    "currentOrUnstructuredPlan": 1391,
+    "comparisonCoreQueued": 1315,
+    "noCurrentCoreRequired": 12
   },
   "comparisonCoreDefinition": [
     {
@@ -41014,23 +41014,6 @@
       },
       {
         "layer": "L1_PLAN_DETECTION",
-        "code": "3974",
-        "name": "ＳＣＡＴ",
-        "market": "Standard",
-        "industry": "情報・通信業",
-        "priorityBand": "P0",
-        "priorityScore": 1000,
-        "candidateHintScore": 0,
-        "candidateHints": [],
-        "researchTask": "一次情報で現行中計・過去中計・正式中計なし・未構造化のいずれかを確認する",
-        "completionRequires": [
-          "checkedAt",
-          "sourceUrl",
-          "explicit_status"
-        ]
-      },
-      {
-        "layer": "L1_PLAN_DETECTION",
         "code": "3981",
         "name": "ビーグリー",
         "market": "Standard",
@@ -47374,6 +47357,63 @@
     "comparisonCore": [
       {
         "layer": "L2_COMPARISON_CORE",
+        "code": "3974",
+        "name": "ＳＣＡＴ",
+        "market": "Standard",
+        "industry": "情報・通信業",
+        "planStatus": "current",
+        "priorityBand": "P1",
+        "priorityScore": 531,
+        "comparisonReadiness": 0.1389,
+        "availableFields": [
+          "evidence"
+        ],
+        "missingFields": [
+          {
+            "key": "period",
+            "label": "計画期間",
+            "impactWeight": 5
+          },
+          {
+            "key": "revenue",
+            "label": "売上目標",
+            "impactWeight": 4
+          },
+          {
+            "key": "profit",
+            "label": "利益目標",
+            "impactWeight": 5
+          },
+          {
+            "key": "margin",
+            "label": "収益性",
+            "impactWeight": 3
+          },
+          {
+            "key": "capital",
+            "label": "資本効率",
+            "impactWeight": 4
+          },
+          {
+            "key": "returnPolicy",
+            "label": "株主還元",
+            "impactWeight": 3
+          },
+          {
+            "key": "strategy",
+            "label": "成長戦略",
+            "impactWeight": 4
+          },
+          {
+            "key": "progress",
+            "label": "最新進捗",
+            "impactWeight": 3
+          }
+        ],
+        "researchTask": "比較を成立させるCore欠損だけを一次情報から補完する"
+      },
+      {
+        "layer": "L2_COMPARISON_CORE",
         "code": "9823",
         "name": "マミーマートホールディングス",
         "market": "Standard",
@@ -51404,6 +51444,35 @@
       },
       {
         "layer": "L2_COMPARISON_CORE",
+        "code": "2301",
+        "name": "学情",
+        "market": "Prime",
+        "industry": "サービス業",
+        "planStatus": "current",
+        "priorityBand": "P1",
+        "priorityScore": 503,
+        "comparisonReadiness": 0.9167,
+        "availableFields": [
+          "period",
+          "revenue",
+          "profit",
+          "margin",
+          "capital",
+          "returnPolicy",
+          "strategy",
+          "evidence"
+        ],
+        "missingFields": [
+          {
+            "key": "progress",
+            "label": "最新進捗",
+            "impactWeight": 3
+          }
+        ],
+        "researchTask": "比較を成立させるCore欠損だけを一次情報から補完する"
+      },
+      {
+        "layer": "L2_COMPARISON_CORE",
         "code": "2303",
         "name": "ドーン",
         "market": "Standard",
@@ -54626,6 +54695,35 @@
         "code": "3035",
         "name": "ケイティケイ",
         "market": "Standard",
+        "industry": "卸売業",
+        "planStatus": "current",
+        "priorityBand": "P1",
+        "priorityScore": 503,
+        "comparisonReadiness": 0.9167,
+        "availableFields": [
+          "period",
+          "revenue",
+          "profit",
+          "margin",
+          "capital",
+          "returnPolicy",
+          "strategy",
+          "evidence"
+        ],
+        "missingFields": [
+          {
+            "key": "progress",
+            "label": "最新進捗",
+            "impactWeight": 3
+          }
+        ],
+        "researchTask": "比較を成立させるCore欠損だけを一次情報から補完する"
+      },
+      {
+        "layer": "L2_COMPARISON_CORE",
+        "code": "3038",
+        "name": "神戸物産",
+        "market": "Prime",
         "industry": "卸売業",
         "planStatus": "current",
         "priorityBand": "P1",
@@ -85458,12 +85556,6 @@
       "checkedAt": "2026-11-21"
     },
     {
-      "code": "2301",
-      "name": "学情",
-      "status": "expired",
-      "checkedAt": "2026-07-20"
-    },
-    {
       "code": "2393",
       "name": "日本ケアサプライ",
       "status": "expired",
@@ -85492,12 +85584,6 @@
       "name": "スター・マイカ・ホールディングス",
       "status": "expired",
       "checkedAt": "2026-08-08"
-    },
-    {
-      "code": "3038",
-      "name": "神戸物産",
-      "status": "expired",
-      "checkedAt": "2026-11-20"
     },
     {
       "code": "3903",

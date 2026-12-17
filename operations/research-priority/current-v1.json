@@ -1,6 +1,6 @@
 {
   "version": "chu-kei-research-priority-v1",
-  "generatedAt": "2026-12-15T15:29:50.311Z",
+  "generatedAt": "2026-12-17T23:49:05.269Z",
   "universeGeneratedAt": "2026-12-15T15:29:49.306Z",
   "sourceBundleSha256": "bf0c7f54d6d7a29b487c0be8c06ee36957abf2bc5c2c5da030710f36b49ca3f7",
   "policy": {
@@ -18,12 +18,12 @@
   "counts": {
     "universe": 3689,
     "sourceBundleCompanies": 3000,
-    "planResolved": 1403,
-    "planPending": 2286,
-    "planCandidateHinted": 1568,
-    "currentOrUnstructuredPlan": 1391,
-    "comparisonCoreQueued": 1315,
-    "noCurrentCoreRequired": 12
+    "planResolved": 1406,
+    "planPending": 2283,
+    "planCandidateHinted": 1566,
+    "currentOrUnstructuredPlan": 1395,
+    "comparisonCoreQueued": 1319,
+    "noCurrentCoreRequired": 11
   },
   "comparisonCoreDefinition": [
     {
@@ -3229,29 +3229,6 @@
         "layer": "L1_PLAN_DETECTION",
         "code": "4054",
         "name": "日本情報クリエイト",
-        "market": "Growth",
-        "industry": "情報・通信業",
-        "priorityBand": "P0",
-        "priorityScore": 1100,
-        "candidateHintScore": 100,
-        "candidateHints": [
-          "plan_like_document_title",
-          "source_url_present",
-          "plan_published_date_present",
-          "evidence_refs_present",
-          "existing_structured_record"
-        ],
-        "researchTask": "一次情報で現行中計・過去中計・正式中計なし・未構造化のいずれかを確認する",
-        "completionRequires": [
-          "checkedAt",
-          "sourceUrl",
-          "explicit_status"
-        ]
-      },
-      {
-        "layer": "L1_PLAN_DETECTION",
-        "code": "4055",
-        "name": "ティアンドエスグループ",
         "market": "Growth",
         "industry": "情報・通信業",
         "priorityBand": "P0",
@@ -6541,29 +6518,6 @@
         "layer": "L1_PLAN_DETECTION",
         "code": "2587",
         "name": "サントリービバレッジ＆フード",
-        "market": "Prime",
-        "industry": "食料品",
-        "priorityBand": "P0",
-        "priorityScore": 1100,
-        "candidateHintScore": 100,
-        "candidateHints": [
-          "plan_like_document_title",
-          "source_url_present",
-          "plan_published_date_present",
-          "evidence_refs_present",
-          "existing_structured_record"
-        ],
-        "researchTask": "一次情報で現行中計・過去中計・正式中計なし・未構造化のいずれかを確認する",
-        "completionRequires": [
-          "checkedAt",
-          "sourceUrl",
-          "explicit_status"
-        ]
-      },
-      {
-        "layer": "L1_PLAN_DETECTION",
-        "code": "2590",
-        "name": "ダイドーグループホールディングス",
         "market": "Prime",
         "industry": "食料品",
         "priorityBand": "P0",
@@ -36866,23 +36820,6 @@
       },
       {
         "layer": "L1_PLAN_DETECTION",
-        "code": "5136",
-        "name": "ｔｒｉｐｌａ",
-        "market": "Growth",
-        "industry": "情報・通信業",
-        "priorityBand": "P0",
-        "priorityScore": 1000,
-        "candidateHintScore": 0,
-        "candidateHints": [],
-        "researchTask": "一次情報で現行中計・過去中計・正式中計なし・未構造化のいずれかを確認する",
-        "completionRequires": [
-          "checkedAt",
-          "sourceUrl",
-          "explicit_status"
-        ]
-      },
-      {
-        "layer": "L1_PLAN_DETECTION",
         "code": "5137",
         "name": "スマートドライブ",
         "market": "Growth",
@@ -47414,6 +47351,63 @@
       },
       {
         "layer": "L2_COMPARISON_CORE",
+        "code": "5136",
+        "name": "ｔｒｉｐｌａ",
+        "market": "Growth",
+        "industry": "情報・通信業",
+        "planStatus": "current",
+        "priorityBand": "P1",
+        "priorityScore": 531,
+        "comparisonReadiness": 0.1389,
+        "availableFields": [
+          "evidence"
+        ],
+        "missingFields": [
+          {
+            "key": "period",
+            "label": "計画期間",
+            "impactWeight": 5
+          },
+          {
+            "key": "revenue",
+            "label": "売上目標",
+            "impactWeight": 4
+          },
+          {
+            "key": "profit",
+            "label": "利益目標",
+            "impactWeight": 5
+          },
+          {
+            "key": "margin",
+            "label": "収益性",
+            "impactWeight": 3
+          },
+          {
+            "key": "capital",
+            "label": "資本効率",
+            "impactWeight": 4
+          },
+          {
+            "key": "returnPolicy",
+            "label": "株主還元",
+            "impactWeight": 3
+          },
+          {
+            "key": "strategy",
+            "label": "成長戦略",
+            "impactWeight": 4
+          },
+          {
+            "key": "progress",
+            "label": "最新進捗",
+            "impactWeight": 3
+          }
+        ],
+        "researchTask": "比較を成立させるCore欠損だけを一次情報から補完する"
+      },
+      {
+        "layer": "L2_COMPARISON_CORE",
         "code": "9823",
         "name": "マミーマートホールディングス",
         "market": "Standard",
@@ -52780,6 +52774,35 @@
         "layer": "L2_COMPARISON_CORE",
         "code": "2579",
         "name": "コカ・コーラ ボトラーズジャパンホールディングス",
+        "market": "Prime",
+        "industry": "食料品",
+        "planStatus": "current",
+        "priorityBand": "P1",
+        "priorityScore": 503,
+        "comparisonReadiness": 0.9167,
+        "availableFields": [
+          "period",
+          "revenue",
+          "profit",
+          "margin",
+          "capital",
+          "returnPolicy",
+          "strategy",
+          "evidence"
+        ],
+        "missingFields": [
+          {
+            "key": "progress",
+            "label": "最新進捗",
+            "impactWeight": 3
+          }
+        ],
+        "researchTask": "比較を成立させるCore欠損だけを一次情報から補完する"
+      },
+      {
+        "layer": "L2_COMPARISON_CORE",
+        "code": "2590",
+        "name": "ダイドーグループホールディングス",
         "market": "Prime",
         "industry": "食料品",
         "planStatus": "current",
@@ -59912,6 +59935,35 @@
       },
       {
         "layer": "L2_COMPARISON_CORE",
+        "code": "4055",
+        "name": "ティアンドエスグループ",
+        "market": "Growth",
+        "industry": "情報・通信業",
+        "planStatus": "current",
+        "priorityBand": "P1",
+        "priorityScore": 503,
+        "comparisonReadiness": 0.9167,
+        "availableFields": [
+          "period",
+          "revenue",
+          "profit",
+          "margin",
+          "capital",
+          "returnPolicy",
+          "strategy",
+          "evidence"
+        ],
+        "missingFields": [
+          {
+            "key": "progress",
+            "label": "最新進捗",
+            "impactWeight": 3
+          }
+        ],
+        "researchTask": "比較を成立させるCore欠損だけを一次情報から補完する"
+      },
+      {
+        "layer": "L2_COMPARISON_CORE",
         "code": "4060",
         "name": "ｒａｋｕｍｏ",
         "market": "Growth",
@@ -64874,6 +64926,35 @@
         "code": "5214",
         "name": "日本電気硝子",
         "market": "Prime",
+        "industry": "ガラス・土石製品",
+        "planStatus": "current",
+        "priorityBand": "P1",
+        "priorityScore": 503,
+        "comparisonReadiness": 0.9167,
+        "availableFields": [
+          "period",
+          "revenue",
+          "profit",
+          "margin",
+          "capital",
+          "returnPolicy",
+          "strategy",
+          "evidence"
+        ],
+        "missingFields": [
+          {
+            "key": "progress",
+            "label": "最新進捗",
+            "impactWeight": 3
+          }
+        ],
+        "researchTask": "比較を成立させるCore欠損だけを一次情報から補完する"
+      },
+      {
+        "layer": "L2_COMPARISON_CORE",
+        "code": "5218",
+        "name": "オハラ",
+        "market": "Standard",
         "industry": "ガラス・土石製品",
         "planStatus": "current",
         "priorityBand": "P1",
@@ -85590,12 +85671,6 @@
       "name": "ｇｕｍｉ",
       "status": "expired",
       "checkedAt": "2026-11-20"
-    },
-    {
-      "code": "5218",
-      "name": "オハラ",
-      "status": "expired",
-      "checkedAt": "2026-11-21"
     },
     {
       "code": "7938",

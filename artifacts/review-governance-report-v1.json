@@ -1,0 +1,96 @@
+{
+  "version": "review-governance-v1.1",
+  "checkedAt": "2026-12-20T23:11:03.476Z",
+  "summary": {
+    "reviewDecisions": 9156,
+    "corrections": 6125,
+    "coreCompanies": 3000,
+    "detailedCompanies": 0,
+    "structuredReviewableCompanies": 3000,
+    "structuredReviewableMinimum": 305,
+    "priorityA": 0,
+    "priorityB": 0,
+    "detailedPrimaryEvidenceDebtMaximum": 2
+  },
+  "passed": 15,
+  "total": 15,
+  "allPassed": true,
+  "checks": [
+    {
+      "name": "schemas/review-decision-v1.schema.json readable",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "schemas/correction-entry-v1.schema.json readable",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "company bundle readable",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "review ledger readable",
+      "ok": true,
+      "detail": "type=object"
+    },
+    {
+      "name": "correction ledger readable",
+      "ok": true,
+      "detail": "type=object"
+    },
+    {
+      "name": "quality debt budget readable",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "review decision records valid",
+      "ok": true,
+      "detail": "invalid=0"
+    },
+    {
+      "name": "approved decisions satisfy double-check gate",
+      "ok": true,
+      "detail": "invalid-approved=0"
+    },
+    {
+      "name": "correction records valid",
+      "ok": true,
+      "detail": "invalid=0"
+    },
+    {
+      "name": "corrected entries link to review decision",
+      "ok": true,
+      "detail": "invalid-corrected=0"
+    },
+    {
+      "name": "reviewable structured company pool does not regress",
+      "ok": true,
+      "detail": "core=3000, detailed=0, total=3000, minimum=305"
+    },
+    {
+      "name": "review queue priorities partition all detailed companies",
+      "ok": true,
+      "detail": "A=0, B=0, total=0"
+    },
+    {
+      "name": "priority B is within quality debt budget",
+      "ok": true,
+      "detail": "actual=0, maximum=2"
+    },
+    {
+      "name": "priority A matches evidence improvement",
+      "ok": true,
+      "detail": "actual=0, minimum=-2"
+    },
+    {
+      "name": "no automatic promotion records",
+      "ok": true,
+      "detail": "automation cannot approve production promotion"
+    }
+  ],
+  "issues": []
+}

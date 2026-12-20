@@ -1,6 +1,6 @@
 {
   "version": "chu-kei-research-priority-v1",
-  "generatedAt": "2026-12-17T23:49:05.269Z",
+  "generatedAt": "2026-12-20T23:10:07.009Z",
   "universeGeneratedAt": "2026-12-15T15:29:49.306Z",
   "sourceBundleSha256": "bf0c7f54d6d7a29b487c0be8c06ee36957abf2bc5c2c5da030710f36b49ca3f7",
   "policy": {
@@ -18,11 +18,11 @@
   "counts": {
     "universe": 3689,
     "sourceBundleCompanies": 3000,
-    "planResolved": 1406,
-    "planPending": 2283,
+    "planResolved": 1408,
+    "planPending": 2281,
     "planCandidateHinted": 1566,
-    "currentOrUnstructuredPlan": 1395,
-    "comparisonCoreQueued": 1319,
+    "currentOrUnstructuredPlan": 1397,
+    "comparisonCoreQueued": 1321,
     "noCurrentCoreRequired": 11
   },
   "comparisonCoreDefinition": [
@@ -37228,23 +37228,6 @@
       },
       {
         "layer": "L1_PLAN_DETECTION",
-        "code": "5587",
-        "name": "インバウンドプラットフォーム",
-        "market": "Growth",
-        "industry": "情報・通信業",
-        "priorityBand": "P0",
-        "priorityScore": 1000,
-        "candidateHintScore": 0,
-        "candidateHints": [],
-        "researchTask": "一次情報で現行中計・過去中計・正式中計なし・未構造化のいずれかを確認する",
-        "completionRequires": [
-          "checkedAt",
-          "sourceUrl",
-          "explicit_status"
-        ]
-      },
-      {
-        "layer": "L1_PLAN_DETECTION",
         "code": "5588",
         "name": "ファーストアカウンティング",
         "market": "Growth",
@@ -43858,23 +43841,6 @@
       },
       {
         "layer": "L1_PLAN_DETECTION",
-        "code": "7494",
-        "name": "コナカ",
-        "market": "Standard",
-        "industry": "小売業",
-        "priorityBand": "P0",
-        "priorityScore": 1000,
-        "candidateHintScore": 0,
-        "candidateHints": [],
-        "researchTask": "一次情報で現行中計・過去中計・正式中計なし・未構造化のいずれかを確認する",
-        "completionRequires": [
-          "checkedAt",
-          "sourceUrl",
-          "explicit_status"
-        ]
-      },
-      {
-        "layer": "L1_PLAN_DETECTION",
         "code": "7502",
         "name": "プラザホールディングス",
         "market": "Standard",
@@ -47355,6 +47321,120 @@
         "name": "ｔｒｉｐｌａ",
         "market": "Growth",
         "industry": "情報・通信業",
+        "planStatus": "current",
+        "priorityBand": "P1",
+        "priorityScore": 531,
+        "comparisonReadiness": 0.1389,
+        "availableFields": [
+          "evidence"
+        ],
+        "missingFields": [
+          {
+            "key": "period",
+            "label": "計画期間",
+            "impactWeight": 5
+          },
+          {
+            "key": "revenue",
+            "label": "売上目標",
+            "impactWeight": 4
+          },
+          {
+            "key": "profit",
+            "label": "利益目標",
+            "impactWeight": 5
+          },
+          {
+            "key": "margin",
+            "label": "収益性",
+            "impactWeight": 3
+          },
+          {
+            "key": "capital",
+            "label": "資本効率",
+            "impactWeight": 4
+          },
+          {
+            "key": "returnPolicy",
+            "label": "株主還元",
+            "impactWeight": 3
+          },
+          {
+            "key": "strategy",
+            "label": "成長戦略",
+            "impactWeight": 4
+          },
+          {
+            "key": "progress",
+            "label": "最新進捗",
+            "impactWeight": 3
+          }
+        ],
+        "researchTask": "比較を成立させるCore欠損だけを一次情報から補完する"
+      },
+      {
+        "layer": "L2_COMPARISON_CORE",
+        "code": "5587",
+        "name": "インバウンドプラットフォーム",
+        "market": "Growth",
+        "industry": "情報・通信業",
+        "planStatus": "current",
+        "priorityBand": "P1",
+        "priorityScore": 531,
+        "comparisonReadiness": 0.1389,
+        "availableFields": [
+          "evidence"
+        ],
+        "missingFields": [
+          {
+            "key": "period",
+            "label": "計画期間",
+            "impactWeight": 5
+          },
+          {
+            "key": "revenue",
+            "label": "売上目標",
+            "impactWeight": 4
+          },
+          {
+            "key": "profit",
+            "label": "利益目標",
+            "impactWeight": 5
+          },
+          {
+            "key": "margin",
+            "label": "収益性",
+            "impactWeight": 3
+          },
+          {
+            "key": "capital",
+            "label": "資本効率",
+            "impactWeight": 4
+          },
+          {
+            "key": "returnPolicy",
+            "label": "株主還元",
+            "impactWeight": 3
+          },
+          {
+            "key": "strategy",
+            "label": "成長戦略",
+            "impactWeight": 4
+          },
+          {
+            "key": "progress",
+            "label": "最新進捗",
+            "impactWeight": 3
+          }
+        ],
+        "researchTask": "比較を成立させるCore欠損だけを一次情報から補完する"
+      },
+      {
+        "layer": "L2_COMPARISON_CORE",
+        "code": "7494",
+        "name": "コナカ",
+        "market": "Standard",
+        "industry": "小売業",
         "planStatus": "current",
         "priorityBand": "P1",
         "priorityScore": 531,

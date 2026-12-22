@@ -1,10 +1,105 @@
 {
-  "schemaVersion":"deep-verification-primary-review-v1",
-  "company":{"code":"6497","name":"ハマイ","market":"Standard","industry":"機械","phase2Order":126},
-  "document":{"title":"2226中期経営計画","sourceUrl":"https://www.hamai-net.com/corporation/ir/plan-2226/01.html","documentType":"formal_management_plan","formalPlanConfirmed":true,"fullTextHumanReviewComplete":true},
-  "structuredAnalysis":{"period":"2022年～2026年（5ヶ年計画）","summary":"長期戦略『ビジョン2030』の中間点である2026年をゴールに置く5ヶ年計画。既存主力製品の拡大・収益性向上、水素を中心とするクリーンエネルギー関連製品、人財開発、サステナビリティ経営を4つの基本戦略としている。","strategyThemes":["既存主力製品の拡大と収益性向上","水素・クリーンエネルギー関連商品の市場投入","人財開発","サステナビリティ経営"],"financialTargets":[{"targetYear":"2026年","metric":"売上高","value":112,"unit":"億円"},{"targetYear":"2026年","metric":"売上高営業利益率","value":10,"unit":"%以上"},{"targetYear":"2026年","metric":"ROIC","value":5,"unit":"%以上"},{"targetYear":"2026年","metric":"ROA","value":5,"unit":"%以上"}],"capitalPolicy":"研究開発費3億円/年、設備投資20億円/5年間を計画し、新分野の製品開発・量産化を推進する。","nonFinancialTargets":[{"targetYear":"2026年","metric":"労働生産性 付加価値高/1人当り BM比指数","value":130},{"targetYear":"2026年","metric":"CO2・廃棄物等削減","value":30,"unit":"%（2021年度比）"}],"importantDefinitions":["ビジョン2030は長期戦略、2226中期経営計画は2022～2026年の5ヶ年計画として分離する。","足元の単年度業績予想と中計策定時の2026年目標を混同しない。"]},
-  "formalPlanBoundary":{"status":"formal_management_plan_confirmed","reason":"会社公式IRが『2226中期経営計画』を2022年起点・2026年ゴールの5ヶ年計画と明示しているため。"},
-  "validation":{"companyIdentityConfirmed":true,"formalPlanConfirmed":true,"formalPlanBoundaryValidated":true,"currentAndLongTermSeparated":true,"forecastActualSeparated":true,"fullTextHumanReviewComplete":true,"visualFigureReviewComplete":false,"strategyStructured":true,"metricsValidated":true,"fieldLevelEvidenceLinked":true,"yearValidated":true,"unitValidated":true,"scopeValidated":true,"capitalPolicyReviewed":true,"templateTextRemaining":false,"independentDoubleCheck":false,"postPublicationLinkAndRenderCheck":false},
-  "evidence":{"officialIrPage":"https://www.hamai-net.com/corporation/ir/index.html","officialPlanRoadmap":"https://www.hamai-net.com/corporation/ir/plan-2226/01.html","officialPlanStrategy":"https://www.hamai-net.com/corporation/ir/plan-2226/02.html","officialPlanMetrics":"https://www.hamai-net.com/corporation/ir/plan-2226/06.html"},
-  "review":{"status":"primary_review_complete_source_recovered_formal_plan_independent_visual_review_pending","reviewedAt":"2026-08-23T13:29:00+09:00","reviewRole":"primary_reviewer","automaticFactCompletionAllowed":false,"automaticApprovalAllowed":false,"deepVerificationApproved":false,"reviewers":["ChatGPT primary review 2026-08-23"]}
+  "company": {
+    "code": "6497",
+    "name": "ハマイ"
+  },
+  "document": {
+    "documentClassification": "formal_midterm_management_plan",
+    "documentType": "formal_midterm_management_plan",
+    "formalPlanConfirmed": true,
+    "fullTextHumanReviewComplete": true,
+    "pageCount": 3,
+    "pdfSha256": "ec5c77eec3dc3f93d74c006e5705cf5df488b054844f520b29894051bf54e2dd",
+    "publishedDate": "2026-12-22",
+    "sourceUrl": "https://www.release.tdnet.info/inbs/140120261215596793.pdf",
+    "title": "長期ビジョン2035及び中期経営計画（2027-2029）策定に関するお知らせ"
+  },
+  "evidence": {
+    "capitalAndShareholderReturnPage": 3,
+    "financialTargetsPage": 3,
+    "officialNoticePages": [
+      1
+    ],
+    "planIdentityPages": [
+      1,
+      2
+    ],
+    "strategyPages": [
+      2
+    ],
+    "visualPagesReviewed": []
+  },
+  "formalPlanBoundary": {
+    "reason": "2026年12月22日開催の取締役会で策定した中期経営計画（2027-2029）（2027年度〜2029年度の3か年、全3ページ）。長期ビジョン2035実現に向けた第1段階として位置づけられ、最終年度2029年度の主要経営指標として売上高189億円、営業利益10.6億円、ROIC6.0%が示されている正式な中期経営計画である。詳細は2027年1月中に別途公表予定とされている。従来の「2226中期経営計画」（2022年〜2026年）の後継計画。",
+    "status": "formal_midterm_management_plan_confirmed"
+  },
+  "review": {
+    "automaticApprovalAllowed": false,
+    "automaticFactCompletionAllowed": false,
+    "deepVerificationApproved": false,
+    "reviewRole": "primary_reviewer",
+    "reviewedAt": "2026-12-23T07:30:00+09:00",
+    "reviewers": [
+      "Muse primary review 2026-12-23"
+    ],
+    "status": "primary_review_complete_formal_plan_confirmed_independent_visual_review_pending"
+  },
+  "schemaVersion": "deep-verification-primary-review-v1",
+  "structuredAnalysis": {
+    "capitalPolicy": "成長投資と財務健全性のバランスを図りつつ、中長期的な企業価値向上に資する投資を進める（p.3）。",
+    "financialTargets": [
+      {
+        "classification": "formal_plan_terminal_target",
+        "fiscalYear": "2029年度",
+        "metric": "売上高",
+        "unit": "億円",
+        "value": 189
+      },
+      {
+        "classification": "formal_plan_terminal_target",
+        "fiscalYear": "2029年度",
+        "metric": "営業利益",
+        "unit": "億円",
+        "value": 10.6
+      },
+      {
+        "classification": "formal_plan_terminal_target",
+        "fiscalYear": "2029年度",
+        "metric": "ROIC",
+        "unit": "%",
+        "value": 6.0
+      }
+    ],
+    "nonFinancialTargets": [],
+    "period": "2027年度〜2029年度",
+    "shareholderReturnPolicy": "成長投資とのバランスを勘案しながら、安定的かつ継続的な還元を基本方針とする（p.3）。配当方針の数値目標は示されていない。",
+    "strategyThemes": [
+      "原価低減・収益向上による事業効率化",
+      "新規事業・海外事業の拡大",
+      "安全と循環型社会に貢献するビジネスモデルの構築",
+      "ESG経営の深化"
+    ],
+    "summary": "中期経営計画（2027-2029）（2027年度〜2029年度、2026年12月22日取締役会決議）。長期ビジョン2035の第1段階として、事業効率化、新規・海外事業拡大、安全と循環型社会に貢献するビジネスモデル構築、ESG経営深化を進め、2029年度に売上高189億円、営業利益10.6億円、ROIC6.0%を目指す。"
+  },
+  "validation": {
+    "capitalPolicyReviewed": true,
+    "companyIdentityConfirmed": true,
+    "fieldLevelEvidenceLinked": true,
+    "forecastActualSeparated": true,
+    "formalPlanBoundaryValidated": true,
+    "formalPlanConfirmed": true,
+    "fullTextHumanReviewComplete": true,
+    "independentDoubleCheck": false,
+    "metricsValidated": true,
+    "postPublicationLinkAndRenderCheck": false,
+    "publicationDateConfirmed": true,
+    "scopeValidated": true,
+    "shareholderReturnPolicyReviewed": true,
+    "strategyStructured": true,
+    "templateTextRemaining": false,
+    "undisclosedAmountsNotInferred": true,
+    "unitValidated": true,
+    "visualFigureReviewComplete": false,
+    "yearValidated": true
+  }
 }

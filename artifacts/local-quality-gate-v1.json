@@ -1,7 +1,7 @@
 {
   "version": "local-quality-gate-v1",
-  "checkedAt": "2026-12-21T22:25:10.535Z",
-  "mode": "full",
+  "checkedAt": "2026-12-22T22:25:35.984Z",
+  "mode": "quick",
   "passed": 9,
   "total": 9,
   "allPassed": true,
@@ -10,7 +10,7 @@
       "name": "Research Platform v2",
       "passed": true,
       "status": 0,
-      "durationMs": 144,
+      "durationMs": 153,
       "stdout": "{\n  \"passed\": true,\n  \"companies\": 3000,\n  \"production\": 0,\n  \"historyCompanies\": 1,\n  \"plans\": 2,\n  \"progressEvents\": 9,\n  \"commercialOffers\": 3,\n  \"forms\": 3,\n  \"releaseStatus\": \"quality_rebase_in_progress\",\n  \"automaticPromotionAllowed\": false,\n  \"pilotReviewStatus\": \"in_review\",\n  \"intakeExample\": \"REQ-20260712-EXAMPL\"\n}",
       "stderr": ""
     },
@@ -18,15 +18,15 @@
       "name": "Quality debt budget",
       "passed": true,
       "status": 0,
-      "durationMs": 269,
-      "stdout": "{\n  \"budgetMode\": \"enforced\",\n  \"effectiveAsOfDate\": \"2026-12-22\",\n  \"totalDebtItems\": 3001,\n  \"affectedCompanies\": 3000,\n  \"affectedByStage\": {\n    \"core\": 3000,\n    \"detailed_extracted\": 0,\n    \"source_indexed\": 0,\n    \"jpx_indexed\": 0\n  },\n  \"debtCounts\": {\n    \"core.missingPageEvidence\": 1,\n    \"deepVerification.notApproved\": 3000\n  },\n  \"regressions\": [],\n  \"improvements\": [\n    {\n      \"dimension\": \"core.missingPageEvidence\",\n      \"actual\": 1,\n      \"maximum\": 14,\n      \"decrease\": 13\n    },\n    {\n      \"dimension\": \"core.missingPublicationDate\",\n      \"actual\": 0,\n      \"maximum\": 1,\n      \"decrease\": 1\n    },\n    {\n      \"dimension\": \"detailed.missingPageEvidence\",\n      \"actual\": 0,\n      \"maximum\": 2,\n      \"decrease\": 2\n    }\n  ]\n}\nReport: /home/hatch/workspace/chu-kei-ai/wt-detection-20261222/artifacts/quality-debt-report-v1.json\nItems: /home/hatch/workspace/chu-kei-ai/wt-detection-20261222/artifacts/quality-debt-items-v1.csv",
+      "durationMs": 382,
+      "stdout": "{\n  \"budgetMode\": \"enforced\",\n  \"effectiveAsOfDate\": \"2026-12-23\",\n  \"totalDebtItems\": 3001,\n  \"affectedCompanies\": 3000,\n  \"affectedByStage\": {\n    \"core\": 3000,\n    \"detailed_extracted\": 0,\n    \"source_indexed\": 0,\n    \"jpx_indexed\": 0\n  },\n  \"debtCounts\": {\n    \"core.missingPageEvidence\": 1,\n    \"deepVerification.notApproved\": 3000\n  },\n  \"regressions\": [],\n  \"improvements\": [\n    {\n      \"dimension\": \"core.missingPageEvidence\",\n      \"actual\": 1,\n      \"maximum\": 14,\n      \"decrease\": 13\n    },\n    {\n      \"dimension\": \"core.missingPublicationDate\",\n      \"actual\": 0,\n      \"maximum\": 1,\n      \"decrease\": 1\n    },\n    {\n      \"dimension\": \"detailed.missingPageEvidence\",\n      \"actual\": 0,\n      \"maximum\": 2,\n      \"decrease\": 2\n    }\n  ]\n}\nReport: /home/hatch/workspace/chu-kei-ai/wt-detection-20261223/artifacts/quality-debt-report-v1.json\nItems: /home/hatch/workspace/chu-kei-ai/wt-detection-20261223/artifacts/quality-debt-items-v1.csv",
       "stderr": ""
     },
     {
       "name": "Quality dashboard",
       "passed": true,
       "status": 0,
-      "durationMs": 187,
+      "durationMs": 295,
       "stdout": "PASS quality source data readable\nPASS quality dashboard HTML exists\nPASS quality dashboard JavaScript exists\nPASS quality dashboard CSS exists\nPASS quality debt budget readable\nPASS structured reviewable company pool does not regress: core=3000, detailed=0, total=3000, minimum=305\nPASS priority A and B partition review queue: A=0, B=0\nPASS priority B within detailed evidence debt budget: actual=0, maximum=2\nPASS priority A reflects evidence improvements: actual=0, minimum=-2\nPASS production publication date gaps within quality debt budget: actual=0, maximum=1\nPASS production primary evidence gaps within quality debt budget: actual=1, maximum=14\nPASS dashboard linked from main navigation\nPASS dashboard explains no automatic promotion\nPASS dashboard requires human review\nPASS dashboard verifies bundle SHA-256\nPASS dashboard has no recommendation language\n\n16/16 checks passed",
       "stderr": ""
     },
@@ -34,15 +34,15 @@
       "name": "Plan detection validation and registry tests",
       "passed": true,
       "status": 0,
-      "durationMs": 850,
-      "stdout": "✔ Plan Detection Candidate Validation - Valid Batch passes validation (2.145149ms)\n✔ Plan Detection Candidate Validation - Rejects non-object root payload (0.565018ms)\n✔ Plan Detection Candidate Validation - Rejects invalid schemaVersion (0.234282ms)\n✔ Plan Detection Candidate Validation - Rejects batchId mismatch with folder name (0.191708ms)\n✔ Plan Detection Candidate Validation - Rejects nonPublic === false (0.261122ms)\n✔ Plan Detection Candidate Validation - Policy constraints validation (0.508944ms)\n✔ Plan Detection Candidate Validation - Rejects no_formal_plan as candidate suggestedStatus (0.232839ms)\n✔ Plan Detection Candidate Validation - Rejects non-HTTPS source URLs (0.184877ms)\n✔ Plan Detection Candidate Validation - Rejects unsafe repository provenance paths (0.49965ms)\n✔ Plan Detection Candidate Validation - Rejects duplicate candidate codes (0.392649ms)\n✔ Plan Detection Registry - Date helper functions toIsoDate and monthEnd (0.511698ms)\n✔ Plan Detection Registry - Date and URL format validators (1.602836ms)\n✔ Plan Detection Registry - focusPeriodText extracts mid-term segment over long-term vision (0.729925ms)\n✔ Plan Detection Registry - extractEndDates date parsing rules (1.883356ms)\n✔ Plan Detection Registry - Overrides and status resolution hierarchy (0.546881ms)\n✔ Plan Detection Registry - Rejects resolved status without valid checkedAt or sourceUrl (0.390046ms)\n✔ Production Entry Point - validate_plan_detection_candidates_v1.mjs runs cleanly (188.633212ms)\n✔ Production Entry Point - build_plan_detection_registry_v1.mjs runs cleanly (222.250652ms)\n✔ Workspace Candidates Data - Existing candidate files pass candidate validation module (59.226401ms)\n✔ Workspace Candidates Data - Batch 004 candidates validation (67.346167ms)\n✔ Workspace Summary Data - Plan detection summary counts validation (26.940891ms)\n✔ Workspace Registry Data - Regression Assertions for specific stock codes (29.45903ms)\nℹ tests 22\nℹ suites 0\nℹ pass 22\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 755.572061",
+      "durationMs": 940,
+      "stdout": "✔ Plan Detection Candidate Validation - Valid Batch passes validation (2.231945ms)\n✔ Plan Detection Candidate Validation - Rejects non-object root payload (0.57897ms)\n✔ Plan Detection Candidate Validation - Rejects invalid schemaVersion (0.207072ms)\n✔ Plan Detection Candidate Validation - Rejects batchId mismatch with folder name (0.210487ms)\n✔ Plan Detection Candidate Validation - Rejects nonPublic === false (0.267162ms)\n✔ Plan Detection Candidate Validation - Policy constraints validation (0.4126ms)\n✔ Plan Detection Candidate Validation - Rejects no_formal_plan as candidate suggestedStatus (0.2198ms)\n✔ Plan Detection Candidate Validation - Rejects non-HTTPS source URLs (0.222294ms)\n✔ Plan Detection Candidate Validation - Rejects unsafe repository provenance paths (0.41894ms)\n✔ Plan Detection Candidate Validation - Rejects duplicate candidate codes (0.424128ms)\n✔ Plan Detection Registry - Date helper functions toIsoDate and monthEnd (1.686465ms)\n✔ Plan Detection Registry - Date and URL format validators (0.300242ms)\n✔ Plan Detection Registry - focusPeriodText extracts mid-term segment over long-term vision (0.73147ms)\n✔ Plan Detection Registry - extractEndDates date parsing rules (1.787517ms)\n✔ Plan Detection Registry - Overrides and status resolution hierarchy (0.518139ms)\n✔ Plan Detection Registry - Rejects resolved status without valid checkedAt or sourceUrl (0.27929ms)\n✔ Production Entry Point - validate_plan_detection_candidates_v1.mjs runs cleanly (187.491014ms)\n✔ Production Entry Point - build_plan_detection_registry_v1.mjs runs cleanly (270.020279ms)\n✔ Workspace Candidates Data - Existing candidate files pass candidate validation module (60.595723ms)\n✔ Workspace Candidates Data - Batch 004 candidates validation (76.152329ms)\n✔ Workspace Summary Data - Plan detection summary counts validation (47.103801ms)\n✔ Workspace Registry Data - Regression Assertions for specific stock codes (31.011869ms)\nℹ tests 22\nℹ suites 0\nℹ pass 22\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 844.796645",
       "stderr": ""
     },
     {
       "name": "v43 quality gate",
       "passed": true,
       "status": 0,
-      "durationMs": 250,
+      "durationMs": 243,
       "stdout": "PASS bundle parts declared and non-empty: declared=43, actual=43\nPASS bundle compressed bytes: actual=729634\nPASS bundle absolute budget: actual=729634, budget=1572864\nPASS bundle SHA-256: bf0c7f54d6d7a29b487c0be8c06ee36957abf2bc5c2c5da030710f36b49ca3f7\nPASS gzip and JSON readable\nPASS company total 3000: actual=3000\nPASS progress rows 353: actual=353\nPASS quality stage totals: {\"core\":3000,\"detailed_extracted\":0,\"source_indexed\":0,\"jpx_indexed\":0}\nPASS security codes unique\nPASS security code format\nPASS company names present\nPASS market values valid\nPASS source confirmed minimum 3000: actual=3000\nPASS structured minimum 3000: actual=3000\nPASS source URLs valid\nPASS legacy date removed\nPASS date semantics present: Coverageβでは省略をnullとして扱う\nPASS quality profile present\nPASS coverage not scored\nPASS coverage has no fabricated metrics\nPASS progress keys unique: duplicates=0\nPASS no orphan progress: orphans=0\nPASS no recommendation language\nPASS index.html exists\nPASS assets/app.js exists\nPASS assets/styles.css exists\nPASS 404.html exists\nPASS manifest.webmanifest exists\nPASS robots.txt exists\nPASS _headers exists\n\n30/30 checks passed",
       "stderr": ""
     },
@@ -50,7 +50,7 @@
       "name": "Syntax site/assets/local-metrics.js",
       "passed": true,
       "status": 0,
-      "durationMs": 90,
+      "durationMs": 84,
       "stdout": "",
       "stderr": ""
     },
@@ -58,7 +58,7 @@
       "name": "Syntax site/assets/metrics.js",
       "passed": true,
       "status": 0,
-      "durationMs": 86,
+      "durationMs": 90,
       "stdout": "",
       "stderr": ""
     },
@@ -66,7 +66,7 @@
       "name": "Syntax site/assets/release.js",
       "passed": true,
       "status": 0,
-      "durationMs": 91,
+      "durationMs": 96,
       "stdout": "",
       "stderr": ""
     },
@@ -74,7 +74,7 @@
       "name": "Syntax site/assets/history.js",
       "passed": true,
       "status": 0,
-      "durationMs": 86,
+      "durationMs": 93,
       "stdout": "",
       "stderr": ""
     }

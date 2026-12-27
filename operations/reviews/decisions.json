@@ -256263,5 +256263,138 @@
   "decisionReason": "従来の出典（2025年2月5日公表の中期計画開示・英語版PDF）が公式サイトから削除され、現在はHTMLエラーページを返す。現行の中期計画（2025年4月〜2028年3月）は公式IRサイトの「中期計画」ページに掲載されており、最終年度目標（売上高1兆4,500億円、営業利益2,000億円、海外売上比率50%以上、営業利益率12%以上、エクイティスプレッド5%以上）は統合レポート2025および有価証券報告書の記載と一致する。計画の変更ではないため plan-events への記録は行わない。",
   "createdAt": "2026-12-14T19:30:00+09:00",
   "reviewedAt": "2026-12-14T19:30:00+09:00"
+ },
+ {
+  "id": "review-7013-20261228-display-correction",
+  "companyCode": "7013",
+  "fromStage": "core",
+  "targetStage": "core",
+  "status": "changes_requested",
+  "checklist": {
+   "officialSource": true,
+   "publicationDate": true,
+   "pageEvidence": true,
+   "numbersUnitsYears": true,
+   "strategyClassification": true,
+   "comparisonDisplay": true,
+   "mobileDisplay": true
+  },
+  "author": "claude-primary-review",
+  "reviewer": "claude-primary-review",
+  "sourceUrl": "https://www.ihi.co.jp/ir/library/management_plan/_cms_conf01/__icsFiles/afieldfile/2026/05/08/FY2026-management_1.pdf",
+  "sourcePages": [
+   "中長期の方向性 PDF p.12（ロードマップ）",
+   "同 p.15（キャピタル・アロケーション）",
+   "同 p.16（経営指標）"
+  ],
+  "note": "表示データのフェーズ番号ずれと根拠のない総還元性向50%・ROIC10%を、2026-05-08公式資料（p.12/15/16）に基づき修正。primary reviewは正しく表示側のみの修正。本人が2026-12-28に修正を承認。",
+  "decisionReason": "公式資料ではフェーズ1 FY2026-FY2028営業利益率10-13%、フェーズ2 FY2029-FY2031営業利益率13%以上、フェーズ3 FY2032-FY2034営業利益率15%以上・ROIC13%以上・売上収益成長率年平均5%以上。表示はフェーズが1つずれており、「Phase2中の累計総還元性向50%以上」「Phase2 ROIC10%以上」は公式資料に根拠がないため削除し、累計投資6,500億円・累計営業CF（3,500億円／7,000億円以上／1兆円以上）と株主還元方針へ差し替える。",
+  "createdAt": "2026-12-28T07:10:00+09:00",
+  "reviewedAt": "2026-12-28T07:10:00+09:00"
+ },
+ {
+  "id": "review-9413-20261228-plan-update-display",
+  "companyCode": "9413",
+  "fromStage": "core",
+  "targetStage": "core",
+  "status": "changes_requested",
+  "checklist": {
+   "officialSource": true,
+   "publicationDate": true,
+   "pageEvidence": true,
+   "numbersUnitsYears": true,
+   "strategyClassification": true,
+   "comparisonDisplay": true,
+   "mobileDisplay": true
+  },
+  "author": "claude-primary-review",
+  "reviewer": "claude-primary-review",
+  "sourceUrl": "https://ssl4.eir-parts.net/doc/9413/tdnet/2801509/00.pdf",
+  "sourcePages": [
+   "2026-05-08適時開示「2025-27中期経営計画の上方修正及び株主還元の強化について」"
+  ],
+  "note": "2026-05-08上方修正（売上高1,730億円・営業利益125億円・純利益89億円・ROE7.9%・配当性向35%目途/総還元性向40%程度）を表示へ反映。primary reviewは修正済みだった。本人が2026-12-28に修正を承認。",
+  "decisionReason": "表示が上方修正前の目標（売上高1,650億円・営業利益115億円・純利益84億円・ROE7.7%）のままだったため、2026-05-08適時開示の上方修正値へ差し替え、出典も開示PDFへ変更する。",
+  "createdAt": "2026-12-28T07:10:00+09:00",
+  "reviewedAt": "2026-12-28T07:10:00+09:00"
+ },
+ {
+  "id": "review-2269-20261228-plan-revision",
+  "companyCode": "2269",
+  "fromStage": "core",
+  "targetStage": "core",
+  "status": "changes_requested",
+  "checklist": {
+   "officialSource": true,
+   "publicationDate": true,
+   "pageEvidence": true,
+   "numbersUnitsYears": true,
+   "strategyClassification": true,
+   "comparisonDisplay": true,
+   "mobileDisplay": true
+  },
+  "author": "claude-primary-review",
+  "reviewer": "claude-primary-review",
+  "sourceUrl": "https://www.meiji.com/pdf/investor/library/settlement_2026_r04.pdf",
+  "sourcePages": [
+   "2026年3月期決算短信（2026-05-14）2026中計目標見直し",
+   "有価証券報告書（2026-06-24提出）"
+  ],
+  "note": "2026-05-14決算短信で見直された2026中計目標（営業利益1,000億円・海外売上高1,828億円・ROIC8.0%以上・ROE8.0%以上・明治ROESG7.8ポイント）へ更新。当期純利益は見直し表にないため目標欄から削除。本人が2026-12-28に修正を承認。",
+  "decisionReason": "表示とprimary reviewが当初目標（営業利益1,165億円・当期純利益765億円・海外売上高2,525億円・ROIC8.5%以上・ROE9.5%以上）のままだったため、2026年5月の見直し後目標へ更新する。資本政策・セグメントROICは見直しで再提示されていないため「当初計画」と明記して残す。",
+  "createdAt": "2026-12-28T07:10:00+09:00",
+  "reviewedAt": "2026-12-28T07:10:00+09:00"
+ },
+ {
+  "id": "review-166A-20261228-source-url",
+  "companyCode": "166A",
+  "fromStage": "core",
+  "targetStage": "core",
+  "status": "changes_requested",
+  "checklist": {
+   "officialSource": true,
+   "publicationDate": true,
+   "pageEvidence": true,
+   "numbersUnitsYears": true,
+   "strategyClassification": true,
+   "comparisonDisplay": true,
+   "mobileDisplay": true
+  },
+  "author": "claude-primary-review",
+  "reviewer": "claude-primary-review",
+  "sourceUrl": "https://ssl4.eir-parts.net/doc/166A/ir_material_for_fiscal_ym/217927/00.pdf",
+  "sourcePages": [
+   "2026年9月期決算説明会書き起こし（2026-11-10）長期ビジョン・第2次中期経営計画の説明部分"
+  ],
+  "note": "検知トリアージ（2026-12-21 document_gone）で出典TDnet PDFが404。計画内容・目標数値に変更はないため出典を公式IR配信PDFへ差し替える。本人が2026-12-28に承認。",
+  "decisionReason": "従来の出典（2026-11-10公表「長期ビジョン・第2次中期経営計画」TDnet PDF）が404となった。公式IR配信の決算説明会書き起こしで第2次中期経営計画（2030年9月期売上高2,290億円、EPS300円、ROE20%以上等）が説明されており登録内容と一致するため、出典を差し替える。計画の変更ではないためplan-eventsへの記録は行わない。",
+  "createdAt": "2026-12-28T07:12:00+09:00",
+  "reviewedAt": "2026-12-28T07:12:00+09:00"
+ },
+ {
+  "id": "review-3992-20261228-source-url",
+  "companyCode": "3992",
+  "fromStage": "core",
+  "targetStage": "core",
+  "status": "changes_requested",
+  "checklist": {
+   "officialSource": true,
+   "publicationDate": true,
+   "pageEvidence": true,
+   "numbersUnitsYears": true,
+   "strategyClassification": true,
+   "comparisonDisplay": true,
+   "mobileDisplay": true
+  },
+  "author": "claude-primary-review",
+  "reviewer": "claude-primary-review",
+  "sourceUrl": "https://ssl4.eir-parts.net/doc/3992/tdnet/2911607/00.pdf",
+  "sourcePages": [
+   "Medium-Term Management Plan (Fiscal Year 2027 – Fiscal Year 2029), November 11, 2026"
+  ],
+  "note": "検知トリアージ（2026-12-21 document_gone）で出典TDnet PDFが404。計画内容・目標数値に変更はないため出典を公式IR配信の計画書PDF（英語版）へ差し替える。本人が2026-12-28に承認。",
+  "decisionReason": "従来の出典（2026-11-11公表「中期経営計画 FY2027–FY2029」TDnet PDF）が404となった。公式IR配信の計画書PDF（英語版、同日公表）でFY2029目標（連結売上高155.5億円、営業利益17.2億円、ROE15%、ROIC17%）が登録内容と一致するため、出典を差し替える。計画の変更ではないためplan-eventsへの記録は行わない。",
+  "createdAt": "2026-12-28T07:12:00+09:00",
+  "reviewedAt": "2026-12-28T07:12:00+09:00"
  }
 ]

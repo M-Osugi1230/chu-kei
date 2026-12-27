@@ -1,9 +1,9 @@
 {
   "version": "quality-debt-budget-v1",
-  "generatedAt": "2026-12-26T22:23:55.498Z",
+  "generatedAt": "2026-12-27T22:10:50.952Z",
   "bundle": {
     "version": "v43-quality-score-v3",
-    "sha256": "bf0c7f54d6d7a29b487c0be8c06ee36957abf2bc5c2c5da030710f36b49ca3f7",
+    "sha256": "d844548636d7ddabde3eceeb48ed0b55b6b0aa18ef7114e1f7b2822e16916449",
     "companyCount": 3000,
     "stageCounts": {
       "core": 3000,
@@ -20,14 +20,14 @@
       "source_indexed": 365,
       "jpx_indexed": 365
     },
-    "effectiveAsOfDate": "2026-12-27"
+    "effectiveAsOfDate": "2026-12-28"
   },
   "budgetMode": "enforced",
   "debtCounts": {
-    "core.missingPageEvidence": 1,
+    "core.missingPageEvidence": 3,
     "deepVerification.notApproved": 3000
   },
-  "totalDebtItems": 3001,
+  "totalDebtItems": 3003,
   "affectedCompanies": 3000,
   "affectedByStage": {
     "core": 3000,
@@ -40,9 +40,9 @@
   "improvements": [
     {
       "dimension": "core.missingPageEvidence",
-      "actual": 1,
+      "actual": 3,
       "maximum": 14,
-      "decrease": 13
+      "decrease": 11
     },
     {
       "dimension": "core.missingPublicationDate",
@@ -2170,6 +2170,14 @@
       "name": "Ｂ－Ｒ サーティワン アイスクリーム",
       "stage": "core",
       "detail": "status=not_started, stars=2"
+    },
+    {
+      "severity": "debt",
+      "dimension": "core.missingPageEvidence",
+      "code": "2269",
+      "name": "明治ホールディングス",
+      "stage": "core",
+      "detail": "no primary evidence reference"
     },
     {
       "severity": "debt",
@@ -23306,6 +23314,14 @@
       "name": "スカパーＪＳＡＴ",
       "stage": "core",
       "detail": "status=not_started, stars=2"
+    },
+    {
+      "severity": "debt",
+      "dimension": "core.missingPageEvidence",
+      "code": "9413",
+      "name": "テレビ東京ホールディングス",
+      "stage": "core",
+      "detail": "no primary evidence reference"
     },
     {
       "severity": "debt",

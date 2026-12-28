@@ -256396,5 +256396,33 @@
   "decisionReason": "従来の出典（2026-11-11公表「中期経営計画 FY2027–FY2029」TDnet PDF）が404となった。公式IR配信の計画書PDF（英語版、同日公表）でFY2029目標（連結売上高155.5億円、営業利益17.2億円、ROE15%、ROIC17%）が登録内容と一致するため、出典を差し替える。計画の変更ではないためplan-eventsへの記録は行わない。",
   "createdAt": "2026-12-28T07:12:00+09:00",
   "reviewedAt": "2026-12-28T07:12:00+09:00"
+ },
+ {
+  "id": "review-3992-20261228-display-update",
+  "companyCode": "3992",
+  "fromStage": "core",
+  "targetStage": "core",
+  "status": "changes_requested",
+  "checklist": {
+   "officialSource": true,
+   "publicationDate": true,
+   "pageEvidence": true,
+   "numbersUnitsYears": true,
+   "strategyClassification": true,
+   "comparisonDisplay": true,
+   "mobileDisplay": true
+  },
+  "author": "claude-primary-review",
+  "reviewer": "claude-primary-review",
+  "sourceUrl": "https://ssl4.eir-parts.net/doc/3992/tdnet/2911607/00.pdf",
+  "sourcePages": [
+   "中期経営計画 FY2027–FY2029（2026-11-11公表）",
+   "同計画 p.18 売上・営業利益計画",
+   "同計画 p.21 経営指標"
+  ],
+  "note": "会社ページ表示が旧計画（2025年9月期-2027年9月期、2025-08-19公表）のままで、登録データ（registry・一次レビュー）の新計画 FY2027–FY2029 と食い違っていたため、表示を登録データに合わせて更新する。本人が2026-12-28に承認。",
+  "decisionReason": "2026-11-11公表の中期経営計画 FY2027–FY2029（2027年9月期～2029年9月期）が現行計画であり、2029年9月期目標は連結売上高155.5億円・連結営業利益17.2億円・ROE15%・ROIC17%・EPS25円・ソリューション売上比率40%。公式計画書PDFで数値を直接確認した。旧計画表示は後継計画公表後も残っていた表示の陳腐化であり、bundle表示データを新計画へ更新する。plan-eventsにplan_supersededを追記する。",
+  "createdAt": "2026-12-28T21:30:00+09:00",
+  "reviewedAt": "2026-12-28T21:30:00+09:00"
  }
 ]

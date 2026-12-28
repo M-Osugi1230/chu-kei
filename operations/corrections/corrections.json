@@ -156669,5 +156669,30 @@
   "reviewDecisionId": "review-3992-20261228-source-url",
   "detectedAt": "2026-12-21T00:55:12.808Z",
   "correctedAt": "2026-12-28T07:12:00+09:00"
+ },
+ {
+  "id": "correction-3992-20261228-display-update",
+  "companyCode": "3992",
+  "fieldPath": "sourceUrl,document,period,planPublishedDate,summary,revenue,profit,margin,capital,returnPolicy,highlights,evidenceRefs,progressAssessment",
+  "before": {
+   "document": "2025年9月期-2027年9月期 連結中期経営計画",
+   "planPublishedDate": "2025-08-19",
+   "sourceUrl": "https://www2.jpx.co.jp/disc/39920/140120250819544173.pdf"
+  },
+  "after": {
+   "document": "中期経営計画 FY2027–FY2029",
+   "period": "2027年9月期～2029年9月期",
+   "planPublishedDate": "2026-11-11",
+   "revenue": "2029年9月期 連結売上高155.5億円",
+   "profit": "2029年9月期 連結営業利益17.2億円",
+   "sourceUrl": "https://ssl4.eir-parts.net/doc/3992/tdnet/2911607/00.pdf"
+  },
+  "reason": "会社ページ表示が旧計画のままで登録データ（FY2027–FY2029）と食い違っていたため、表示を新計画に合わせて更新する。本人が2026-12-28に承認。",
+  "sourceUrl": "https://ssl4.eir-parts.net/doc/3992/tdnet/2911607/00.pdf",
+  "sourcePage": "中期経営計画 FY2027–FY2029 (2026-11-11) p.18, p.21",
+  "status": "corrected",
+  "reviewDecisionId": "review-3992-20261228-display-update",
+  "detectedAt": "2026-12-28T07:12:00+09:00",
+  "correctedAt": "2026-12-28T21:30:00+09:00"
  }
 ]

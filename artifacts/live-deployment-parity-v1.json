@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "audit": "live-deployment-parity-v1",
+  "checkedAt": "2026-12-31T22:26:26.581Z",
+  "mode": "offline",
+  "canonical": {
+    "sourceFetchedAt": "2026-12-29T03:46:55.398028Z",
+    "companyCount": 3689,
+    "resolvedCount": 1412,
+    "pendingCount": 2277,
+    "indexSha256": "ee26195741747f7b3e3d0bf7bdf99b75ef6665890e1038c5d71ec060e19bbcac",
+    "sourceBundleSha256": "53687233e3093ae0970fd2887326c9c1226dfc1966f51d0135b2ca794bffde23"
+  },
+  "publicCandidate": "https://chu-kei.com/",
+  "publicationVerified": false,
+  "checks": [
+    {
+      "name": "canonical universe count",
+      "passed": true,
+      "detail": "3689"
+    },
+    {
+      "name": "registry universe count",
+      "passed": true,
+      "detail": "3689"
+    },
+    {
+      "name": "public summary universe count",
+      "passed": true,
+      "detail": "3689"
+    },
+    {
+      "name": "frontend manifest count",
+      "passed": true,
+      "detail": "3689"
+    },
+    {
+      "name": "frontend index built from committed source bundle",
+      "passed": true,
+      "detail": "frontend=53687233e3093ae0970fd2887326c9c1226dfc1966f51d0135b2ca794bffde23 source=53687233e3093ae0970fd2887326c9c1226dfc1966f51d0135b2ca794bffde23"
+    },
+    {
+      "name": "frontend shards cover universe",
+      "passed": true,
+      "detail": "185 detail files"
+    },
+    {
+      "name": "pending status consistency",
+      "passed": true,
+      "detail": "resolved=1412 pending=2277"
+    },
+    {
+      "name": "override counts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "local frontend index SHA-256",
+      "passed": true,
+      "detail": "ee26195741747f7b3e3d0bf7bdf99b75ef6665890e1038c5d71ec060e19bbcac"
+    }
+  ],
+  "errors": [],
+  "result": "LOCAL_PASSED"
+}

@@ -1,0 +1,191 @@
+{
+  "version": "bundle-capacity-analysis-v1",
+  "generatedAt": "2026-12-31T22:26:18.555Z",
+  "baseline": {
+    "manifestCompressedBytes": 730930,
+    "recompressedBytes": 730930,
+    "uncompressedBytes": 11200800,
+    "absoluteBudgetBytes": 131072,
+    "headroomBytes": -599858,
+    "structuredCompanies": 3000
+  },
+  "sourceIndexed": [],
+  "simulations": [
+    {
+      "name": "remove company.evidenceRefs",
+      "bytes": 633238,
+      "savedBytes": 97692
+    },
+    {
+      "name": "remove company.summary",
+      "bytes": 657518,
+      "savedBytes": 73412
+    },
+    {
+      "name": "remove company.highlights",
+      "bytes": 666627,
+      "savedBytes": 64303
+    },
+    {
+      "name": "remove company.warnings",
+      "bytes": 678671,
+      "savedBytes": 52259
+    },
+    {
+      "name": "remove company.themes",
+      "bytes": 691663,
+      "savedBytes": 39267
+    },
+    {
+      "name": "remove company.capital",
+      "bytes": 704667,
+      "savedBytes": 26263
+    },
+    {
+      "name": "remove company.returnPolicy",
+      "bytes": 705054,
+      "savedBytes": 25876
+    },
+    {
+      "name": "remove company.document",
+      "bytes": 711454,
+      "savedBytes": 19476
+    },
+    {
+      "name": "remove company.period",
+      "bytes": 725062,
+      "savedBytes": 5868
+    },
+    {
+      "name": "remove company.tier",
+      "bytes": 729791,
+      "savedBytes": 1139
+    },
+    {
+      "name": "remove company.reviewEvidence",
+      "bytes": 730930,
+      "savedBytes": 0
+    },
+    {
+      "name": "remove empty arrays and null optional fields",
+      "bytes": 730930,
+      "savedBytes": 0
+    },
+    {
+      "name": "remove company.reviewEvidence plus empty arrays/nulls",
+      "bytes": 730930,
+      "savedBytes": 0
+    },
+    {
+      "name": "remove company.reviewEvidence",
+      "bytes": 730930,
+      "savedBytes": 0
+    }
+  ],
+  "fieldStats": {
+    "warnings": {
+      "occurrences": 3000,
+      "jsonBytes": 1236937
+    },
+    "evidenceRefs": {
+      "occurrences": 3000,
+      "jsonBytes": 1087389
+    },
+    "progressAssessment": {
+      "occurrences": 2765,
+      "jsonBytes": 1023738
+    },
+    "summary": {
+      "occurrences": 3000,
+      "jsonBytes": 850502
+    },
+    "highlights": {
+      "occurrences": 3000,
+      "jsonBytes": 832549
+    },
+    "quality": {
+      "occurrences": 3000,
+      "jsonBytes": 770360
+    },
+    "productionApproval": {
+      "occurrences": 3000,
+      "jsonBytes": 572133
+    },
+    "flags": {
+      "occurrences": 3000,
+      "jsonBytes": 501061
+    },
+    "revenue": {
+      "occurrences": 3000,
+      "jsonBytes": 442523
+    },
+    "margin": {
+      "occurrences": 3000,
+      "jsonBytes": 425117
+    },
+    "profit": {
+      "occurrences": 3000,
+      "jsonBytes": 404637
+    },
+    "capital": {
+      "occurrences": 3000,
+      "jsonBytes": 402388
+    },
+    "returnPolicy": {
+      "occurrences": 3000,
+      "jsonBytes": 397183
+    },
+    "themes": {
+      "occurrences": 3000,
+      "jsonBytes": 196404
+    },
+    "document": {
+      "occurrences": 3000,
+      "jsonBytes": 193964
+    },
+    "sourceUrl": {
+      "occurrences": 3000,
+      "jsonBytes": 177496
+    },
+    "period": {
+      "occurrences": 3000,
+      "jsonBytes": 119538
+    },
+    "category": {
+      "occurrences": 3000,
+      "jsonBytes": 111152
+    },
+    "name": {
+      "occurrences": 3000,
+      "jsonBytes": 69570
+    },
+    "tier": {
+      "occurrences": 3000,
+      "jsonBytes": 42720
+    },
+    "industry": {
+      "occurrences": 3000,
+      "jsonBytes": 42399
+    },
+    "lastVerifiedDate": {
+      "occurrences": 3000,
+      "jsonBytes": 36000
+    },
+    "planPublishedDate": {
+      "occurrences": 3000,
+      "jsonBytes": 35988
+    },
+    "market": {
+      "occurrences": 3000,
+      "jsonBytes": 24902
+    },
+    "code": {
+      "occurrences": 3000,
+      "jsonBytes": 18000
+    },
+    "stage": {
+      "occurrences": 3000,
+      "jsonBytes": 18000
+    }
+  }
+}

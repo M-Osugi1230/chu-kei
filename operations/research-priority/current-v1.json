@@ -1,7 +1,7 @@
 {
   "version": "chu-kei-research-priority-v1",
-  "generatedAt": "2026-12-29T03:46:56.519Z",
-  "universeGeneratedAt": "2026-12-29T03:46:55.578Z",
+  "generatedAt": "2026-12-31T22:26:24.445Z",
+  "universeGeneratedAt": "2026-12-31T22:26:21.800Z",
   "sourceBundleSha256": "53687233e3093ae0970fd2887326c9c1226dfc1966f51d0135b2ca794bffde23",
   "policy": {
     "productGoal": "企業数の網羅性を維持しながら、企業発見・比較能力を最大化する",
@@ -18,12 +18,12 @@
   "counts": {
     "universe": 3689,
     "sourceBundleCompanies": 3000,
-    "planResolved": 1411,
-    "planPending": 2278,
-    "planCandidateHinted": 1565,
-    "currentOrUnstructuredPlan": 1400,
-    "comparisonCoreQueued": 1324,
-    "noCurrentCoreRequired": 11
+    "planResolved": 1412,
+    "planPending": 2277,
+    "planCandidateHinted": 1564,
+    "currentOrUnstructuredPlan": 1393,
+    "comparisonCoreQueued": 1317,
+    "noCurrentCoreRequired": 19
   },
   "comparisonCoreDefinition": [
     {
@@ -10819,29 +10819,6 @@
         "layer": "L1_PLAN_DETECTION",
         "code": "3135",
         "name": "マーケットエンタープライズ",
-        "market": "Standard",
-        "industry": "小売業",
-        "priorityBand": "P0",
-        "priorityScore": 1100,
-        "candidateHintScore": 100,
-        "candidateHints": [
-          "plan_like_document_title",
-          "source_url_present",
-          "plan_published_date_present",
-          "evidence_refs_present",
-          "existing_structured_record"
-        ],
-        "researchTask": "一次情報で現行中計・過去中計・正式中計なし・未構造化のいずれかを確認する",
-        "completionRequires": [
-          "checkedAt",
-          "sourceUrl",
-          "explicit_status"
-        ]
-      },
-      {
-        "layer": "L1_PLAN_DETECTION",
-        "code": "3137",
-        "name": "ファンデリー",
         "market": "Standard",
         "industry": "小売業",
         "priorityBand": "P0",
@@ -47979,35 +47956,6 @@
       },
       {
         "layer": "L2_COMPARISON_CORE",
-        "code": "1429",
-        "name": "日本アクア",
-        "market": "Prime",
-        "industry": "建設業",
-        "planStatus": "current",
-        "priorityBand": "P1",
-        "priorityScore": 503,
-        "comparisonReadiness": 0.9167,
-        "availableFields": [
-          "period",
-          "revenue",
-          "profit",
-          "margin",
-          "capital",
-          "returnPolicy",
-          "strategy",
-          "evidence"
-        ],
-        "missingFields": [
-          {
-            "key": "progress",
-            "label": "最新進捗",
-            "impactWeight": 3
-          }
-        ],
-        "researchTask": "比較を成立させるCore欠損だけを一次情報から補完する"
-      },
-      {
-        "layer": "L2_COMPARISON_CORE",
         "code": "1430",
         "name": "ファーストコーポレーション",
         "market": "Standard",
@@ -50763,35 +50711,6 @@
       },
       {
         "layer": "L2_COMPARISON_CORE",
-        "code": "2009",
-        "name": "鳥越製粉",
-        "market": "Standard",
-        "industry": "食料品",
-        "planStatus": "current",
-        "priorityBand": "P1",
-        "priorityScore": 503,
-        "comparisonReadiness": 0.9167,
-        "availableFields": [
-          "period",
-          "revenue",
-          "profit",
-          "margin",
-          "capital",
-          "returnPolicy",
-          "strategy",
-          "evidence"
-        ],
-        "missingFields": [
-          {
-            "key": "progress",
-            "label": "最新進捗",
-            "impactWeight": 3
-          }
-        ],
-        "researchTask": "比較を成立させるCore欠損だけを一次情報から補完する"
-      },
-      {
-        "layer": "L2_COMPARISON_CORE",
         "code": "2053",
         "name": "中部飼料",
         "market": "Prime",
@@ -52187,35 +52106,6 @@
         "code": "2428",
         "name": "ウェルネット",
         "market": "Standard",
-        "industry": "サービス業",
-        "planStatus": "current",
-        "priorityBand": "P1",
-        "priorityScore": 503,
-        "comparisonReadiness": 0.9167,
-        "availableFields": [
-          "period",
-          "revenue",
-          "profit",
-          "margin",
-          "capital",
-          "returnPolicy",
-          "strategy",
-          "evidence"
-        ],
-        "missingFields": [
-          {
-            "key": "progress",
-            "label": "最新進捗",
-            "impactWeight": 3
-          }
-        ],
-        "researchTask": "比較を成立させるCore欠損だけを一次情報から補完する"
-      },
-      {
-        "layer": "L2_COMPARISON_CORE",
-        "code": "2429",
-        "name": "ワールドホールディングス",
-        "market": "Prime",
         "industry": "サービス業",
         "planStatus": "current",
         "priorityBand": "P1",
@@ -54533,35 +54423,6 @@
       },
       {
         "layer": "L2_COMPARISON_CORE",
-        "code": "2982",
-        "name": "ＡＤワークスグループ",
-        "market": "Prime",
-        "industry": "不動産業",
-        "planStatus": "current",
-        "priorityBand": "P1",
-        "priorityScore": 503,
-        "comparisonReadiness": 0.9167,
-        "availableFields": [
-          "period",
-          "revenue",
-          "profit",
-          "margin",
-          "capital",
-          "returnPolicy",
-          "strategy",
-          "evidence"
-        ],
-        "missingFields": [
-          {
-            "key": "progress",
-            "label": "最新進捗",
-            "impactWeight": 3
-          }
-        ],
-        "researchTask": "比較を成立させるCore欠損だけを一次情報から補完する"
-      },
-      {
-        "layer": "L2_COMPARISON_CORE",
         "code": "2984",
         "name": "ヤマイチエステート",
         "market": "Standard",
@@ -55465,6 +55326,35 @@
         "name": "マクニカホールディングス",
         "market": "Prime",
         "industry": "卸売業",
+        "planStatus": "current",
+        "priorityBand": "P1",
+        "priorityScore": 503,
+        "comparisonReadiness": 0.9167,
+        "availableFields": [
+          "period",
+          "revenue",
+          "profit",
+          "margin",
+          "capital",
+          "returnPolicy",
+          "strategy",
+          "evidence"
+        ],
+        "missingFields": [
+          {
+            "key": "progress",
+            "label": "最新進捗",
+            "impactWeight": 3
+          }
+        ],
+        "researchTask": "比較を成立させるCore欠損だけを一次情報から補完する"
+      },
+      {
+        "layer": "L2_COMPARISON_CORE",
+        "code": "3137",
+        "name": "ファンデリー",
+        "market": "Standard",
+        "industry": "小売業",
         "planStatus": "current",
         "priorityBand": "P1",
         "priorityScore": 503,
@@ -59378,35 +59268,6 @@
         "layer": "L2_COMPARISON_CORE",
         "code": "3908",
         "name": "コラボス",
-        "market": "Standard",
-        "industry": "情報・通信業",
-        "planStatus": "current",
-        "priorityBand": "P1",
-        "priorityScore": 503,
-        "comparisonReadiness": 0.9167,
-        "availableFields": [
-          "period",
-          "revenue",
-          "profit",
-          "margin",
-          "capital",
-          "returnPolicy",
-          "strategy",
-          "evidence"
-        ],
-        "missingFields": [
-          {
-            "key": "progress",
-            "label": "最新進捗",
-            "impactWeight": 3
-          }
-        ],
-        "researchTask": "比較を成立させるCore欠損だけを一次情報から補完する"
-      },
-      {
-        "layer": "L2_COMPARISON_CORE",
-        "code": "3909",
-        "name": "ショーケース",
         "market": "Standard",
         "industry": "情報・通信業",
         "planStatus": "current",
@@ -64770,35 +64631,6 @@
       },
       {
         "layer": "L2_COMPARISON_CORE",
-        "code": "5108",
-        "name": "ブリヂストン",
-        "market": "Prime",
-        "industry": "ゴム製品",
-        "planStatus": "current",
-        "priorityBand": "P1",
-        "priorityScore": 503,
-        "comparisonReadiness": 0.9167,
-        "availableFields": [
-          "period",
-          "revenue",
-          "profit",
-          "margin",
-          "capital",
-          "returnPolicy",
-          "strategy",
-          "evidence"
-        ],
-        "missingFields": [
-          {
-            "key": "progress",
-            "label": "最新進捗",
-            "impactWeight": 3
-          }
-        ],
-        "researchTask": "比較を成立させるCore欠損だけを一次情報から補完する"
-      },
-      {
-        "layer": "L2_COMPARISON_CORE",
         "code": "5121",
         "name": "藤倉コンポジット",
         "market": "Prime",
@@ -69383,35 +69215,6 @@
         "layer": "L2_COMPARISON_CORE",
         "code": "6301",
         "name": "小松製作所",
-        "market": "Prime",
-        "industry": "機械",
-        "planStatus": "current",
-        "priorityBand": "P1",
-        "priorityScore": 503,
-        "comparisonReadiness": 0.9167,
-        "availableFields": [
-          "period",
-          "revenue",
-          "profit",
-          "margin",
-          "capital",
-          "returnPolicy",
-          "strategy",
-          "evidence"
-        ],
-        "missingFields": [
-          {
-            "key": "progress",
-            "label": "最新進捗",
-            "impactWeight": 3
-          }
-        ],
-        "researchTask": "比較を成立させるCore欠損だけを一次情報から補完する"
-      },
-      {
-        "layer": "L2_COMPARISON_CORE",
-        "code": "6302",
-        "name": "住友重機械工業",
         "market": "Prime",
         "industry": "機械",
         "planStatus": "current",
@@ -76953,35 +76756,6 @@
         "code": "7832",
         "name": "バンダイナムコホールディングス",
         "market": "Prime",
-        "industry": "その他製品",
-        "planStatus": "current",
-        "priorityBand": "P1",
-        "priorityScore": 503,
-        "comparisonReadiness": 0.9167,
-        "availableFields": [
-          "period",
-          "revenue",
-          "profit",
-          "margin",
-          "capital",
-          "returnPolicy",
-          "strategy",
-          "evidence"
-        ],
-        "missingFields": [
-          {
-            "key": "progress",
-            "label": "最新進捗",
-            "impactWeight": 3
-          }
-        ],
-        "researchTask": "比較を成立させるCore欠損だけを一次情報から補完する"
-      },
-      {
-        "layer": "L2_COMPARISON_CORE",
-        "code": "7841",
-        "name": "遠藤製作所",
-        "market": "Standard",
         "industry": "その他製品",
         "planStatus": "current",
         "priorityBand": "P1",
@@ -85797,8 +85571,20 @@
   },
   "excludedFromCurrentCore": [
     {
+      "code": "1429",
+      "name": "日本アクア",
+      "status": "expired",
+      "checkedAt": "2026-11-15"
+    },
+    {
       "code": "1711",
       "name": "ＳＤＳホールディングス",
+      "status": "expired",
+      "checkedAt": "2026-11-21"
+    },
+    {
+      "code": "2009",
+      "name": "鳥越製粉",
       "status": "expired",
       "checkedAt": "2026-11-21"
     },
@@ -85807,6 +85593,12 @@
       "name": "日本ケアサプライ",
       "status": "expired",
       "checkedAt": "2026-11-21"
+    },
+    {
+      "code": "2429",
+      "name": "ワールドホールディングス",
+      "status": "expired",
+      "checkedAt": "2026-11-20"
     },
     {
       "code": "2461",
@@ -85833,10 +85625,40 @@
       "checkedAt": "2026-08-08"
     },
     {
+      "code": "2982",
+      "name": "ＡＤワークスグループ",
+      "status": "expired",
+      "checkedAt": "2026-11-20"
+    },
+    {
       "code": "3903",
       "name": "ｇｕｍｉ",
       "status": "expired",
       "checkedAt": "2026-11-20"
+    },
+    {
+      "code": "3909",
+      "name": "ショーケース",
+      "status": "expired",
+      "checkedAt": "2026-11-21"
+    },
+    {
+      "code": "5108",
+      "name": "ブリヂストン",
+      "status": "expired",
+      "checkedAt": "2026-11-20"
+    },
+    {
+      "code": "6302",
+      "name": "住友重機械工業",
+      "status": "expired",
+      "checkedAt": "2026-08-08"
+    },
+    {
+      "code": "7841",
+      "name": "遠藤製作所",
+      "status": "expired",
+      "checkedAt": "2026-11-21"
     },
     {
       "code": "7938",
